@@ -1,0 +1,52 @@
+name: Build and test
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: GHC 9.6.7 on ${{ matrix.os }}
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-24.04, macos-15]
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - uses: haskell-actions/setup@9f3ac506801e8cf9661c4418b85eac599d33e426
+        with:
+          ghc-version: '9.6.7'
+          cabal-update: false
+      - name: Compile the executable and regression tests
+        run: |
+          ghc --version
+          ghc-pkg field unix version
+          mkdir -p build/cli build/tests
+          flags=(-O2 -Wall -Werror -haddock -Winvalid-haddock -isrc)
+          ghc "${flags[@]}" -outputdir build/cli -o build/abcert app/Main.hs
+          ghc "${flags[@]}" -outputdir build/tests -o build/regression tests/Main.hs
+      - name: Run regression tests
+        run: build/regression
+      - name: Verify both water examples
+        run: |
+          check() {
+            expected=$1
+            shift
+            actual=0
+            build/abcert "$@" > build/result.json || actual=$?
+            cat build/result.json
+            test "$actual" -eq "$expected"
+          }
+          check 1 examples/water.xyz --digits 4 --model direct --out build/water.json
+          check 1 examples/water.xyz --digits 4 --model direct --verify build/water.json
+          check 0 examples/water_6.xyz --digits 6 --model direct
+          python3 -c 'import json; assert json.load(open("build/result.json"))["axes"]["A"]["upper_ppm"] == "3.428596"'
