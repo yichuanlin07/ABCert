@@ -1,2 +1,5 @@
 * -text
 *.zip binary
+*.gz binary
+*.npy binary
+*.gz.00? binary

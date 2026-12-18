@@ -1,0 +1,89 @@
+{
+  "started": "2026-12-17T19:42:00.470592-05:00",
+  "finished": "2026-12-17T19:42:06.144687-05:00",
+  "seed": null,
+  "version": "0.1.0rc1",
+  "numpy": "2.5.5",
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "sha256": {
+    "historical/baseline/screen/moments.csv": "e86f8089850a6347ef2a5bebf151833cfb79de406e9c0a948f31fc0774953013",
+    "historical/baseline/screen/proofs.jsonl": "496496c04d319d769bc4c6ec4e3a034e76862002df4c1b653439f10b655cf877",
+    "historical/baseline/screen/pairs.csv": "347cbabdc700e3890ba52fd5409663b11a64d3af126fa23250e6fd6ad351ae30",
+    "historical/baseline/screen/counts.csv": "567ffdce4e6a2f3816f2f050312fc42b1647de97570f113318879a6c73f5a041",
+    "historical/baseline/screen/inputs.json": "9a41e16469b4f4cc528a02242d5d501069934f08107e6ba90c7574369abf4c5b",
+    "historical/source/input/data/gdb9.tar.gz": "45255048ac6d83ea4b923ecdf7d6fb6dc62bfec5e80fbc5bcfd93a62157a31db",
+    "historical/analysis/reference_verifier/src/reference_verifier/__init__.py": "96a39e263708f9127088816a6d4a314ae8eb345ef164a5b32619793d647a9898",
+    "historical/analysis/reference_verifier/src/reference_verifier/__main__.py": "b9c6fd00a0226093157994c95901d3d5dd570639bee37a04257899e2c1f94ed3",
+    "historical/analysis/reference_verifier/src/reference_verifier/cli.py": "c1e0fe728c68dc8f2b79e6c44bfaf0692e780ea0f1cbdfc44dcbc2c5c85fda9d",
+    "historical/analysis/reference_verifier/src/reference_verifier/formats.py": "35fc109a1ca4827b823fa33c673b1f99a7f0762be629fa93996c5c4810febaf2",
+    "historical/analysis/reference_verifier/src/reference_verifier/integer.py": "fdbfd62bea718a5808014f5db1627b6239e7218871839db6b9b154c6f8cb1deb",
+    "historical/analysis/reference_verifier/src/reference_verifier/proof.py": "d9e30d30b93b037d2592bbecd8146dcd1eb6a0cb525ee00491dd600515f6db90",
+    "historical/analysis/reference_verifier/src/reference_verifier/ratio.py": "ec3e1ffe13ef9312ae58347c1e6ce1a11536b8ed28c6039f6c2b7df5d376f89b",
+    "historical/analysis/reference_verifier/src/reference_verifier/storage.py": "7fafec496ad67b4a081745f2823027cd702725a7e434f0098b094e075ff71241",
+    "historical/analysis/reference_verifier/src/reference_verifier/masses.json": "1611643588ca260ae9a0158387e6fc82f0dfd89fa17e3c89f033ea9b522e0bc8",
+    "historical/baseline/SHA256.json": "ac43ae31eac5ab158fea4f6e67687bf5b5dd08b91ffdab0be1012ae9f08c005a"
+  },
+  "script_sha256": "0e98593913fac089a8eaed69f71b1a470ca347fc19000145dd466e911d8a4b77",
+  "screens": {
+    "100": {
+      "ppm": 100,
+      "records": 133880,
+      "pairs": 8961860260,
+      "candidate_counts": [
+        12108308,
+        14515,
+        389
+      ],
+      "candidate_ids": 747,
+      "certain_broad": 0,
+      "refine_ids": 747,
+      "xyz": 201,
+      "sdf": 203,
+      "gained": 8,
+      "lost": 6,
+      "retained": 195
+    },
+    "1000": {
+      "ppm": 1000,
+      "records": 133880,
+      "pairs": 8961860260,
+      "candidate_counts": [
+        27757547,
+        92022,
+        2259
+      ],
+      "candidate_ids": 4138,
+      "certain_broad": 351,
+      "refine_ids": 3545,
+      "xyz": 1000,
+      "sdf": 1002,
+      "gained": 11,
+      "lost": 9,
+      "retained": 991
+    },
+    "10000": {
+      "ppm": 10000,
+      "records": 133880,
+      "pairs": 8961860260,
+      "candidate_counts": [
+        184950126,
+        4583861,
+        409285
+      ],
+      "candidate_ids": 120304,
+      "certain_broad": 318713,
+      "refine_ids": 81148,
+      "xyz": 362171,
+      "sdf": 362213,
+      "gained": 660,
+      "lost": 618,
+      "retained": 361553
+    }
+  },
+  "refinement_count": 81909,
+  "temporary_sha256": {
+    "candidates-100.npy": "fe7c79984e88085e0aed2a62f37b5320a5fd30470450ec87326a5c0b625f0cce",
+    "candidates-1000.npy": "2f0dec48335c5b03c729ddcd0bd51583ee05460f71196c91c6bee984b53188e1",
+    "candidates-10000.npy": "c9c9a11c1328d2b66d8f7c5bd2e960156fc977c11c29deea3d458f6ace47eec6"
+  }
+}

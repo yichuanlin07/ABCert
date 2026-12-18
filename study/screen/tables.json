@@ -1,0 +1,16 @@
+{
+  "executed": "2026-12-17T20:06:59.106479-05:00",
+  "seed": null,
+  "version": "0.1.0rc1",
+  "inputs_sha256": {
+    "counts.csv": "eb5d94f96f4e60f6492a6b481ed543ac712b46efb71e1d22cb8324cb3ee99999",
+    "axes.csv": "b19f2bdc28ef76553f78ccd7905ca8f4da292dab5748697b3b5b207959800272",
+    "tables.py": "249e6be5115e13baafd75a464b9cefbecab974fd75b1aa781f4e0736add6b2f7",
+    "candidates.py": "0e98593913fac089a8eaed69f71b1a470ca347fc19000145dd466e911d8a4b77"
+  },
+  "outputs_sha256": {
+    "thresholds.tex": "93e8088db6ccfd5a3faccc1b431d1e5a0f8e5fa08b219ef796e6ce16c7233537",
+    "union.tex": "2194ad1fb635054e1615dec593c83d73b6009494010b64435e13f1f882fdadd8",
+    "shift.tex": "736aee7d7a3268830b04377404fd07795392c2a9233365a3774ec984c9c98349"
+  }
+}

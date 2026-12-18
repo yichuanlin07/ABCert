@@ -1,0 +1,494 @@
+{
+  "started": "2026-12-17T19:15:16.896704-05:00",
+  "finished": "2026-12-17T19:15:44.382062-05:00",
+  "version": "0.1.0rc1",
+  "previous_version": "0.1.0.dev0",
+  "python": "3.12.10",
+  "numpy": "2.5.5",
+  "seed": null,
+  "tolerance_ppm": 100,
+  "scopes": [
+    "direct",
+    "binary32"
+  ],
+  "inputs_sha256": {
+    "previous/logs/regression.csv": "5399a1687ead092229cf1096930f13baa53bff5a30b6aec3dd96b140d2aa2dba",
+    "previous/logs/regression.json": "13666fe89affb67950331a71aeb029d41df76a60b46a23e5ff0f77d464a25330",
+    "checks/compare.py": "754a7fc6a39a74a9e0547600645dfd18d96da90e8fecf685baed553486be93a0",
+    "original/input/data/archive_pairs.json": "0e9c243bcf660aef08ecb671601309f450930a625fb11a32e16e27fe1fcc5362",
+    "original/input/results/QM9.csv": "98f5956223e6864c77fb235e1ea70079623233663e44c463799a54c015157214",
+    "original/input/results/expanded.csv": "d4e0ea2d1a9df4f787cb51921bd90b66f0bfdf4b614515ae6435dc7425b059ac",
+    "original/input/data/nci.json": "9b27331edbb1e194f1f90b7902a8568b18d556a8c91b8835dbdc81d44c20f6c8",
+    "original/input/results/NCI4.csv": "9a86250c3644b66d9984f2a7f6f0a64f737f1e80b84a13e49625428fb6c4ca27",
+    "original/input/data/gaussian.json": "f10bf4b59f3484d7f82701e42d428939a141c2faaa301be5855988676567818d",
+    "original/input/results/G16.csv": "7737de307f122fc666a9df809b36d38f271a4d28ff1c9f1fc69bd02a245a214a",
+    "original/input/results/G4.csv": "f17d6e53b12e84d1e8bdb54e8c1c270c4bf3b068165cd332cc0d453606eb432f",
+    "original/input/data/gdb9.tar.gz": "45255048ac6d83ea4b923ecdf7d6fb6dc62bfec5e80fbc5bcfd93a62157a31db",
+    "original/input/data/raw_outputs.tar.xz": "46793b22a0914b11affbb48540d9f9163f1d9b663ee3620727df73c575673eba",
+    "reference_verifier/src/reference_verifier/cli.py": "c1e0fe728c68dc8f2b79e6c44bfaf0692e780ea0f1cbdfc44dcbc2c5c85fda9d",
+    "reference_verifier/src/reference_verifier/formats.py": "35fc109a1ca4827b823fa33c673b1f99a7f0762be629fa93996c5c4810febaf2",
+    "reference_verifier/src/reference_verifier/integer.py": "fdbfd62bea718a5808014f5db1627b6239e7218871839db6b9b154c6f8cb1deb",
+    "reference_verifier/src/reference_verifier/proof.py": "d9e30d30b93b037d2592bbecd8146dcd1eb6a0cb525ee00491dd600515f6db90",
+    "reference_verifier/src/reference_verifier/ratio.py": "ec3e1ffe13ef9312ae58347c1e6ce1a11536b8ed28c6039f6c2b7df5d376f89b",
+    "reference_verifier/src/reference_verifier/storage.py": "7fafec496ad67b4a081745f2823027cd702725a7e434f0098b094e075ff71241",
+    "reference_verifier/src/reference_verifier/__init__.py": "96a39e263708f9127088816a6d4a314ae8eb345ef164a5b32619793d647a9898",
+    "reference_verifier/src/reference_verifier/__main__.py": "b9c6fd00a0226093157994c95901d3d5dd570639bee37a04257899e2c1f94ed3",
+    "reference_verifier/src/reference_verifier/masses.json": "1611643588ca260ae9a0158387e6fc82f0dfd89fa17e3c89f033ea9b522e0bc8"
+  },
+  "output_sha256": "191a2f046162c8f1ed37c477c94417a9aa7bc687e9f4dd94f35040abff52f863",
+  "previous_comparator": "status, A/B/C_status, A/B/C_trial_ppm, A/B/C_upper_ppm",
+  "precision": "Printed decimal endpoints in ppm. Differences are new minus old.",
+  "data_sources": "QM9 archived SDF, Lee final Input orientation and a four-place archive rewrite, NCI saved XYZ exports.",
+  "total": {
+    "rows": 4693,
+    "old_status": {
+      "counterexample": 3339,
+      "certain": 1326,
+      "undetermined": 28
+    },
+    "new_status": {
+      "counterexample": 3339,
+      "certain": 1326,
+      "undetermined": 28
+    },
+    "file_status_changes": 0,
+    "rows_with_status_changes": 0,
+    "rows_with_endpoint_changes": 0,
+    "axes": {
+      "A": {
+        "classification_changes": 0,
+        "trial_ppm": {
+          "changes": 0,
+          "missing": 0,
+          "max_absolute_delta_ppm": "0.000000"
+        },
+        "upper_ppm": {
+          "changes": 0,
+          "missing": 0,
+          "max_absolute_delta_ppm": "0.000000"
+        }
+      },
+      "B": {
+        "classification_changes": 0,
+        "trial_ppm": {
+          "changes": 0,
+          "missing": 0,
+          "max_absolute_delta_ppm": "0.000000"
+        },
+        "upper_ppm": {
+          "changes": 0,
+          "missing": 0,
+          "max_absolute_delta_ppm": "0.000000"
+        }
+      },
+      "C": {
+        "classification_changes": 0,
+        "trial_ppm": {
+          "changes": 0,
+          "missing": 0,
+          "max_absolute_delta_ppm": "0.000000"
+        },
+        "upper_ppm": {
+          "changes": 0,
+          "missing": 0,
+          "max_absolute_delta_ppm": "0.000000"
+        }
+      }
+    }
+  },
+  "models": {
+    "direct": {
+      "rows": 2645,
+      "old_status": {
+        "counterexample": 1725,
+        "certain": 919,
+        "undetermined": 1
+      },
+      "new_status": {
+        "counterexample": 1725,
+        "certain": 919,
+        "undetermined": 1
+      },
+      "file_status_changes": 0,
+      "rows_with_status_changes": 0,
+      "rows_with_endpoint_changes": 0,
+      "axes": {
+        "A": {
+          "classification_changes": 0,
+          "trial_ppm": {
+            "changes": 0,
+            "missing": 0,
+            "max_absolute_delta_ppm": "0.000000"
+          },
+          "upper_ppm": {
+            "changes": 0,
+            "missing": 0,
+            "max_absolute_delta_ppm": "0.000000"
+          }
+        },
+        "B": {
+          "classification_changes": 0,
+          "trial_ppm": {
+            "changes": 0,
+            "missing": 0,
+            "max_absolute_delta_ppm": "0.000000"
+          },
+          "upper_ppm": {
+            "changes": 0,
+            "missing": 0,
+            "max_absolute_delta_ppm": "0.000000"
+          }
+        },
+        "C": {
+          "classification_changes": 0,
+          "trial_ppm": {
+            "changes": 0,
+            "missing": 0,
+            "max_absolute_delta_ppm": "0.000000"
+          },
+          "upper_ppm": {
+            "changes": 0,
+            "missing": 0,
+            "max_absolute_delta_ppm": "0.000000"
+          }
+        }
+      }
+    },
+    "binary32": {
+      "rows": 2048,
+      "old_status": {
+        "counterexample": 1614,
+        "certain": 407,
+        "undetermined": 27
+      },
+      "new_status": {
+        "counterexample": 1614,
+        "certain": 407,
+        "undetermined": 27
+      },
+      "file_status_changes": 0,
+      "rows_with_status_changes": 0,
+      "rows_with_endpoint_changes": 0,
+      "axes": {
+        "A": {
+          "classification_changes": 0,
+          "trial_ppm": {
+            "changes": 0,
+            "missing": 0,
+            "max_absolute_delta_ppm": "0.000000"
+          },
+          "upper_ppm": {
+            "changes": 0,
+            "missing": 0,
+            "max_absolute_delta_ppm": "0.000000"
+          }
+        },
+        "B": {
+          "classification_changes": 0,
+          "trial_ppm": {
+            "changes": 0,
+            "missing": 0,
+            "max_absolute_delta_ppm": "0.000000"
+          },
+          "upper_ppm": {
+            "changes": 0,
+            "missing": 0,
+            "max_absolute_delta_ppm": "0.000000"
+          }
+        },
+        "C": {
+          "classification_changes": 0,
+          "trial_ppm": {
+            "changes": 0,
+            "missing": 0,
+            "max_absolute_delta_ppm": "0.000000"
+          },
+          "upper_ppm": {
+            "changes": 0,
+            "missing": 0,
+            "max_absolute_delta_ppm": "0.000000"
+          }
+        }
+      }
+    }
+  },
+  "cohorts": {
+    "NCI4": {
+      "rows": 512,
+      "old_status": {
+        "certain": 421,
+        "counterexample": 91
+      },
+      "new_status": {
+        "certain": 421,
+        "counterexample": 91
+      },
+      "file_status_changes": 0,
+      "rows_with_status_changes": 0,
+      "rows_with_endpoint_changes": 0,
+      "axes": {
+        "A": {
+          "classification_changes": 0,
+          "trial_ppm": {
+            "changes": 0,
+            "missing": 0,
+            "max_absolute_delta_ppm": "0.000000"
+          },
+          "upper_ppm": {
+            "changes": 0,
+            "missing": 0,
+            "max_absolute_delta_ppm": "0.000000"
+          }
+        },
+        "B": {
+          "classification_changes": 0,
+          "trial_ppm": {
+            "changes": 0,
+            "missing": 0,
+            "max_absolute_delta_ppm": "0.000000"
+          },
+          "upper_ppm": {
+            "changes": 0,
+            "missing": 0,
+            "max_absolute_delta_ppm": "0.000000"
+          }
+        },
+        "C": {
+          "classification_changes": 0,
+          "trial_ppm": {
+            "changes": 0,
+            "missing": 0,
+            "max_absolute_delta_ppm": "0.000000"
+          },
+          "upper_ppm": {
+            "changes": 0,
+            "missing": 0,
+            "max_absolute_delta_ppm": "0.000000"
+          }
+        }
+      }
+    },
+    "G16": {
+      "rows": 58,
+      "old_status": {
+        "certain": 58
+      },
+      "new_status": {
+        "certain": 58
+      },
+      "file_status_changes": 0,
+      "rows_with_status_changes": 0,
+      "rows_with_endpoint_changes": 0,
+      "axes": {
+        "A": {
+          "classification_changes": 0,
+          "trial_ppm": {
+            "changes": 0,
+            "missing": 0,
+            "max_absolute_delta_ppm": "0.000000"
+          },
+          "upper_ppm": {
+            "changes": 0,
+            "missing": 0,
+            "max_absolute_delta_ppm": "0.000000"
+          }
+        },
+        "B": {
+          "classification_changes": 0,
+          "trial_ppm": {
+            "changes": 0,
+            "missing": 0,
+            "max_absolute_delta_ppm": "0.000000"
+          },
+          "upper_ppm": {
+            "changes": 0,
+            "missing": 0,
+            "max_absolute_delta_ppm": "0.000000"
+          }
+        },
+        "C": {
+          "classification_changes": 0,
+          "trial_ppm": {
+            "changes": 0,
+            "missing": 0,
+            "max_absolute_delta_ppm": "0.000000"
+          },
+          "upper_ppm": {
+            "changes": 0,
+            "missing": 0,
+            "max_absolute_delta_ppm": "0.000000"
+          }
+        }
+      }
+    },
+    "G4": {
+      "rows": 58,
+      "old_status": {
+        "counterexample": 43,
+        "certain": 15
+      },
+      "new_status": {
+        "counterexample": 43,
+        "certain": 15
+      },
+      "file_status_changes": 0,
+      "rows_with_status_changes": 0,
+      "rows_with_endpoint_changes": 0,
+      "axes": {
+        "A": {
+          "classification_changes": 0,
+          "trial_ppm": {
+            "changes": 0,
+            "missing": 0,
+            "max_absolute_delta_ppm": "0.000000"
+          },
+          "upper_ppm": {
+            "changes": 0,
+            "missing": 0,
+            "max_absolute_delta_ppm": "0.000000"
+          }
+        },
+        "B": {
+          "classification_changes": 0,
+          "trial_ppm": {
+            "changes": 0,
+            "missing": 0,
+            "max_absolute_delta_ppm": "0.000000"
+          },
+          "upper_ppm": {
+            "changes": 0,
+            "missing": 0,
+            "max_absolute_delta_ppm": "0.000000"
+          }
+        },
+        "C": {
+          "classification_changes": 0,
+          "trial_ppm": {
+            "changes": 0,
+            "missing": 0,
+            "max_absolute_delta_ppm": "0.000000"
+          },
+          "upper_ppm": {
+            "changes": 0,
+            "missing": 0,
+            "max_absolute_delta_ppm": "0.000000"
+          }
+        }
+      }
+    },
+    "QM9": {
+      "rows": 2017,
+      "old_status": {
+        "counterexample": 1591,
+        "certain": 425,
+        "undetermined": 1
+      },
+      "new_status": {
+        "counterexample": 1591,
+        "certain": 425,
+        "undetermined": 1
+      },
+      "file_status_changes": 0,
+      "rows_with_status_changes": 0,
+      "rows_with_endpoint_changes": 0,
+      "axes": {
+        "A": {
+          "classification_changes": 0,
+          "trial_ppm": {
+            "changes": 0,
+            "missing": 0,
+            "max_absolute_delta_ppm": "0.000000"
+          },
+          "upper_ppm": {
+            "changes": 0,
+            "missing": 0,
+            "max_absolute_delta_ppm": "0.000000"
+          }
+        },
+        "B": {
+          "classification_changes": 0,
+          "trial_ppm": {
+            "changes": 0,
+            "missing": 0,
+            "max_absolute_delta_ppm": "0.000000"
+          },
+          "upper_ppm": {
+            "changes": 0,
+            "missing": 0,
+            "max_absolute_delta_ppm": "0.000000"
+          }
+        },
+        "C": {
+          "classification_changes": 0,
+          "trial_ppm": {
+            "changes": 0,
+            "missing": 0,
+            "max_absolute_delta_ppm": "0.000000"
+          },
+          "upper_ppm": {
+            "changes": 0,
+            "missing": 0,
+            "max_absolute_delta_ppm": "0.000000"
+          }
+        }
+      }
+    },
+    "expanded": {
+      "rows": 2048,
+      "old_status": {
+        "counterexample": 1614,
+        "certain": 407,
+        "undetermined": 27
+      },
+      "new_status": {
+        "counterexample": 1614,
+        "certain": 407,
+        "undetermined": 27
+      },
+      "file_status_changes": 0,
+      "rows_with_status_changes": 0,
+      "rows_with_endpoint_changes": 0,
+      "axes": {
+        "A": {
+          "classification_changes": 0,
+          "trial_ppm": {
+            "changes": 0,
+            "missing": 0,
+            "max_absolute_delta_ppm": "0.000000"
+          },
+          "upper_ppm": {
+            "changes": 0,
+            "missing": 0,
+            "max_absolute_delta_ppm": "0.000000"
+          }
+        },
+        "B": {
+          "classification_changes": 0,
+          "trial_ppm": {
+            "changes": 0,
+            "missing": 0,
+            "max_absolute_delta_ppm": "0.000000"
+          },
+          "upper_ppm": {
+            "changes": 0,
+            "missing": 0,
+            "max_absolute_delta_ppm": "0.000000"
+          }
+        },
+        "C": {
+          "classification_changes": 0,
+          "trial_ppm": {
+            "changes": 0,
+            "missing": 0,
+            "max_absolute_delta_ppm": "0.000000"
+          },
+          "upper_ppm": {
+            "changes": 0,
+            "missing": 0,
+            "max_absolute_delta_ppm": "0.000000"
+          }
+        }
+      }
+    }
+  }
+}

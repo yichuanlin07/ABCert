@@ -1,0 +1,96 @@
+{
+  "version": "0.1.0rc1",
+  "start": "2026-12-17T19:10:51.176949-05:00",
+  "finish": "2026-12-17T19:12:37.281708-05:00",
+  "rdkit": "2026.09.3",
+  "input_sha256": {
+    "historical/baseline/isotopes/sites.py": "f8c1524204fdbd7f0613913ace5c0f4c35237c2e4810248e189e04b1b6933980",
+    "historical/baseline/analysis/rebuild.py": "03cbc4a623a57671443509677c513acec9ee7edfa287a1e0db114f3a33585e9e",
+    "historical/source/input/data/nci.json": "9b27331edbb1e194f1f90b7902a8568b18d556a8c91b8835dbdc81d44c20f6c8",
+    "historical/source/input/data/raw_outputs.tar.xz": "46793b22a0914b11affbb48540d9f9163f1d9b663ee3620727df73c575673eba",
+    "historical/source/input/data/gdb9.tar.gz": "45255048ac6d83ea4b923ecdf7d6fb6dc62bfec5e80fbc5bcfd93a62157a31db",
+    "historical/source/input/data/dsgdb9nsd.xyz.tar.bz2": "3a63848ac80691bdb8d41834b575afad345b9300d7a2db0c38adb7f6eaa8360c",
+    "historical/source/input/protocol/archive_ids.json": "dfe69b7e0b90f8e3cb569e7ec998f0903e079a348dbe247029a8e91560548466",
+    "historical/source/input/protocol/sample.json": "e8a09e85cfac521ab84a854e20f6c03ba3b4ddf055dbaded7a03cdd03792f1d1",
+    "historical/baseline/reference_verifier/src/reference_verifier/integer.py": "fdbfd62bea718a5808014f5db1627b6239e7218871839db6b9b154c6f8cb1deb",
+    "historical/baseline/reference_verifier/src/reference_verifier/ratio.py": "ec3e1ffe13ef9312ae58347c1e6ce1a11536b8ed28c6039f6c2b7df5d376f89b",
+    "historical/baseline/reference_verifier/src/reference_verifier/proof.py": "d9e30d30b93b037d2592bbecd8146dcd1eb6a0cb525ee00491dd600515f6db90",
+    "historical/baseline/reference_verifier/src/reference_verifier/formats.py": "35fc109a1ca4827b823fa33c673b1f99a7f0762be629fa93996c5c4810febaf2",
+    "historical/baseline/reference_verifier/src/reference_verifier/masses.json": "1611643588ca260ae9a0158387e6fc82f0dfd89fa17e3c89f033ea9b522e0bc8"
+  },
+  "seed": null,
+  "masses": {
+    "H": "2.014101778",
+    "C": "13.00335484",
+    "N": "15.0001089",
+    "O": "17.999161"
+  },
+  "geometry_count": 2618,
+  "all": {
+    "classes": 51723,
+    "sites": 52262,
+    "all_joint": 51691,
+    "certified": 51661,
+    "counterexamples": 44,
+    "median": {
+      "actual_ppm": 0.35381849572413415,
+      "slope_ppm": 2.900006862699784,
+      "trial_ppm": 2.90017,
+      "upper_ppm": 3.050976
+    }
+  },
+  "classes": {
+    "D": {
+      "classes": 26083,
+      "sites": 26386,
+      "all_joint": 26064,
+      "certified": 26043,
+      "counterexamples": 29,
+      "median": {
+        "actual_ppm": 0.5370550889560732,
+        "slope_ppm": 4.768677598190784,
+        "trial_ppm": 4.768998,
+        "upper_ppm": 4.903044
+      }
+    },
+    "13C": {
+      "classes": 18860,
+      "sites": 19059,
+      "all_joint": 18847,
+      "certified": 18841,
+      "counterexamples": 12,
+      "median": {
+        "actual_ppm": 0.20867669425772561,
+        "slope_ppm": 1.5289119290541007,
+        "trial_ppm": 1.5291130000000002,
+        "upper_ppm": 1.672423
+      }
+    },
+    "15N": {
+      "classes": 2741,
+      "sites": 2749,
+      "all_joint": 2741,
+      "certified": 2740,
+      "counterexamples": 1,
+      "median": {
+        "actual_ppm": 0.2592495487174773,
+        "slope_ppm": 1.986118135665073,
+        "trial_ppm": 1.986212,
+        "upper_ppm": 2.134461
+      }
+    },
+    "18O": {
+      "classes": 4039,
+      "sites": 4068,
+      "all_joint": 4039,
+      "certified": 4037,
+      "counterexamples": 2,
+      "median": {
+        "actual_ppm": 0.47991403073766037,
+        "slope_ppm": 3.878240165494329,
+        "trial_ppm": 3.878316,
+        "upper_ppm": 4.05398
+      }
+    }
+  }
+}

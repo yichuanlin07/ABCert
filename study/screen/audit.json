@@ -1,0 +1,57 @@
+{
+  "started": "2026-12-17T19:45:40.938238-05:00",
+  "finished": "2026-12-17T19:45:47.534476-05:00",
+  "version": "0.1.0rc1",
+  "seed": null,
+  "inputs_sha256": {
+    "moments.csv": "e86f8089850a6347ef2a5bebf151833cfb79de406e9c0a948f31fc0774953013",
+    "bounds.jsonl.gz": "559649448d75b1b601c29ce9957dbe880a13c6e242271925c56360d02362448f",
+    "audit.py": "1f20bd1b7844b2d010cd5a9612072e180b67c227d42046a9640756a870a0bb81",
+    "candidates.py": "0e98593913fac089a8eaed69f71b1a470ca347fc19000145dd466e911d8a4b77",
+    "pairs-100.csv.gz": "34d476116c1df82e5902223022f9c2d1ef72a849f73ae6c91c38736082697dcf",
+    "pairs-1000.csv.gz": "7e4a2599735134215a37b90567df5220e03f31f425bb1fed78a6eef8ea85bd49",
+    "pairs-10000.csv.gz": "9e39c9f25efbf3073b92d34e66f24aac37b4a315ea7c12b990e0005a929989a9"
+  },
+  "results": {
+    "100": {
+      "axis_counts_C_B_A": [
+        8799340,
+        21807,
+        389
+      ],
+      "counts": {
+        "both": 195,
+        "added": 8,
+        "lost": 6,
+        "open": 295
+      }
+    },
+    "1000": {
+      "axis_counts_C_B_A": [
+        26125558,
+        179013,
+        2259
+      ],
+      "counts": {
+        "both": 991,
+        "added": 11,
+        "lost": 9,
+        "open": 1092
+      }
+    },
+    "10000": {
+      "axis_counts_C_B_A": [
+        200239062,
+        10102372,
+        409285
+      ],
+      "counts": {
+        "both": 361553,
+        "added": 660,
+        "lost": 618,
+        "open": 53830
+      }
+    }
+  },
+  "mismatches": 0
+}

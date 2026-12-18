@@ -1,0 +1,85 @@
+{
+  "started": "2026-12-17T19:44:30.677327-05:00",
+  "finished": "2026-12-17T19:44:30.692326-05:00",
+  "software": "0.1.0rc1",
+  "seed": null,
+  "inputs_sha256": {
+    "third/screen/proofs.jsonl": "496496c04d319d769bc4c6ec4e3a034e76862002df4c1b653439f10b655cf877",
+    "third/screen/pairs.csv": "347cbabdc700e3890ba52fd5409663b11a64d3af126fa23250e6fd6ad351ae30",
+    "pairs-100.csv.gz": "34d476116c1df82e5902223022f9c2d1ef72a849f73ae6c91c38736082697dcf",
+    "shifts.py": "169956ebd88b2603a6d525f8eff842a1f56f77090f0fb00fc8f19288c461b15f",
+    "bounds.py": "7273ccf848c9310a1834bcc01f37a3ed0599b0fd7046da21a3989fb7bead5416",
+    "candidates.py": "0e98593913fac089a8eaed69f71b1a470ca347fc19000145dd466e911d8a4b77"
+  },
+  "outputs_sha256": {
+    "axes.csv": "b19f2bdc28ef76553f78ccd7905ca8f4da292dab5748697b3b5b207959800272",
+    "flips.csv": "6307d1c45eaa39c8796e5f5bbd783f60843014686db29d6ffbe23016149265ae"
+  },
+  "pairs": 14,
+  "axis_rows": 42,
+  "major_shifts": [
+    {
+      "i": 21898,
+      "j": 23759,
+      "outcome": "gained",
+      "xyz_axis": "A",
+      "sdf_axis": "A",
+      "xyz_max_ppm": 131.98725935715544,
+      "sdf_max_ppm": 59.4291785948977,
+      "change_ppm": -72.55808076225776,
+      "original_axis_change_ppm": -72.55808076225776,
+      "reselection_ppm": 0.0
+    },
+    {
+      "i": 26780,
+      "j": 74346,
+      "outcome": "lost",
+      "xyz_axis": "A",
+      "sdf_axis": "A",
+      "xyz_max_ppm": 59.73258530771299,
+      "sdf_max_ppm": 103.61685790702919,
+      "change_ppm": 43.8842725993162,
+      "original_axis_change_ppm": 43.8842725993162,
+      "reselection_ppm": 0.0
+    },
+    {
+      "i": 23785,
+      "j": 23789,
+      "outcome": "gained",
+      "xyz_axis": "A",
+      "sdf_axis": "A",
+      "xyz_max_ppm": 107.42930388332434,
+      "sdf_max_ppm": 65.56154009190601,
+      "change_ppm": -41.86776379141833,
+      "original_axis_change_ppm": -41.86776379141833,
+      "reselection_ppm": 0.0
+    }
+  ],
+  "dominant_before": {
+    "A": 12,
+    "B": 2
+  },
+  "dominant_after": {
+    "A": 9,
+    "C": 2,
+    "B": 3
+  },
+  "changed_axis": 3,
+  "higher_file_changed": [
+    [
+      4691,
+      11141,
+      "C"
+    ],
+    [
+      28083,
+      51247,
+      "A"
+    ],
+    [
+      132305,
+      132382,
+      "B"
+    ]
+  ]
+}

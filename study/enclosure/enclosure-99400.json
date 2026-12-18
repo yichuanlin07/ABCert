@@ -1,0 +1,97 @@
+{
+  "start": "2026-12-18T12:53:22-05:00",
+  "finish": "2026-12-18T12:53:22-05:00",
+  "id": 99400,
+  "version": "0.1.0rc1",
+  "model": "truncate",
+  "seed": null,
+  "inputs_sha256": {
+    "99400-truncate.json": "a616e40fd494b66bb512173d0b0e8c12fd53b991aaef2327557e74f95883f69f",
+    "archive_pairs.json": "0e9c243bcf660aef08ecb671601309f450930a625fb11a32e16e27fe1fcc5362",
+    "masses.json": "1611643588ca260ae9a0158387e6fc82f0dfd89fa17e3c89f033ea9b522e0bc8",
+    "sample-99400.json": "6d8f1d723e6589d376b142a1c9b273275d2e413a1befaeadeecd13b9d7d671e3",
+    "sample.py": "94f3f7ab04caa5c661a66fd27553ecf9133e8bf7956fec9a0ae0bec590d182e6"
+  },
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "mpmath": "1.3.0",
+  "mp_dps": 110,
+  "script_sha256": "9315f5f570790f84cae39ece134296d6a3b008d3dbbdf37e04fd76ce16c73b8d",
+  "covered_closed_cell_vertices": 1152921504606846976,
+  "enumerated_feasible_vertices": 1,
+  "directions": "independent_file_eigenvectors_10^34",
+  "root_scaling": "100000000000000000000000000000000000000000000000000000000000000000",
+  "strict_comparisons": [
+    {
+      "axis": "A",
+      "side": "lower",
+      "positive_pivots": 3,
+      "scaled_pivot_floor_10_to_36": [
+        53268151718467178192725961972905,
+        379890182042283315061650905960622342,
+        543120852918553488378573154473422958
+      ]
+    },
+    {
+      "axis": "A",
+      "side": "upper",
+      "positive_pivots": 1,
+      "scaled_pivot_floor_10_to_36": [
+        76724085536894155468351
+      ]
+    },
+    {
+      "axis": "B",
+      "side": "lower",
+      "positive_pivots": 2,
+      "scaled_pivot_floor_10_to_36": [
+        45679048858598733623977759396513,
+        263191540606274664904066002842001347
+      ]
+    },
+    {
+      "axis": "B",
+      "side": "upper",
+      "positive_pivots": 2,
+      "scaled_pivot_floor_10_to_36": [
+        612862406449047148877582594285551274,
+        429463022611104226622101
+      ]
+    },
+    {
+      "axis": "C",
+      "side": "lower",
+      "positive_pivots": 1,
+      "scaled_pivot_floor_10_to_36": [
+        54042382362660877768364665754960
+      ]
+    },
+    {
+      "axis": "C",
+      "side": "upper",
+      "positive_pivots": 3,
+      "scaled_pivot_floor_10_to_36": [
+        1188997905680315380444208598141434865,
+        357219856875921610308190058122615117,
+        752942085561937325992031
+      ]
+    }
+  ],
+  "strict_all_axis_enclosure": true,
+  "feasible_lower_checks": {
+    "A": {
+      "T_floor_times_10_to_48": 98367808712261517807212838365480218622333996,
+      "T_ceiling_times_10_to_48": 98367808712261517807212838365480218622333997,
+      "relative_gap_ceiling_times_10_to_42": 9589394648826941429210178946507018669
+    },
+    "B": {
+      "T_floor_times_10_to_48": 86349887682987897631738594162719029285332279,
+      "T_ceiling_times_10_to_48": 86349887682987897631738594162719029285332280,
+      "relative_gap_ceiling_times_10_to_42": 90102225038970103227788247765730052999
+    },
+    "C": {
+      "T_floor_times_10_to_48": 91430578279147378044993938758570213178549401,
+      "T_ceiling_times_10_to_48": 91430578279147378044993938758570213178549402,
+      "relative_gap_ceiling_times_10_to_42": 28969748441655106740659227983734907881
+    }
+  }
+}

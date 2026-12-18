@@ -1,0 +1,23 @@
+{
+  "started": "2026-12-17T19:46:19.925306-05:00",
+  "finished": "2026-12-17T19:47:15.461965-05:00",
+  "workers": 7,
+  "version": "0.1.0rc1",
+  "seed": null,
+  "inputs_sha256": {
+    "historical/source/input/data/gdb9.tar.gz": "45255048ac6d83ea4b923ecdf7d6fb6dc62bfec5e80fbc5bcfd93a62157a31db",
+    "historical/baseline/screen/proofs.jsonl": "496496c04d319d769bc4c6ec4e3a034e76862002df4c1b653439f10b655cf877",
+    "historical/baseline/screen/moments.csv": "e86f8089850a6347ef2a5bebf151833cfb79de406e9c0a948f31fc0774953013",
+    "historical/analysis/screen/bounds.jsonl.gz": "559649448d75b1b601c29ce9957dbe880a13c6e242271925c56360d02362448f",
+    "historical/analysis/screen/verify.py": "d37779e205f9b09bfec2bced680b37dae7722a3d4db6b9ae9c175b7b8542d000",
+    "historical/analysis/screen/bounds.py": "7273ccf848c9310a1834bcc01f37a3ed0599b0fd7046da21a3989fb7bead5416",
+    "historical/analysis/screen/candidates.py": "0e98593913fac089a8eaed69f71b1a470ca347fc19000145dd466e911d8a4b77",
+    "historical/analysis/screen/candidates.json": "de32ae7329213ef83389a6e9241befaf25c5ee0ccb84d511b2de7fae375a0219"
+  },
+  "verified": 81911,
+  "branch_axis_comparisons": 737199,
+  "failures": 0,
+  "special_positivity_checks": [
+    14564
+  ]
+}

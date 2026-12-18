@@ -1,0 +1,83 @@
+{
+  "start": "2026-12-17T19:42:32-05:00",
+  "finish": "2026-12-17T19:44:03-05:00",
+  "software": "0.1.0rc1",
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "numpy": "2.5.5",
+  "seed": null,
+  "input_sha256": {
+    "historical/analysis/isotopes/axes.py": "b96b8c0a9fab873742dba1a92f630838a434e5ef2101975f9205396316f0dd9e",
+    "historical/baseline/isotopes/summary.json": "c1f215160510f520f128b4474e75cfeb30b378f603c4720ca133ba4d9db24067",
+    "historical/baseline/isotopes/sites.csv": "c33cbff82c43e9ab8e479ae540e319e73b04f0ef8eeffc8b4b324834de7d2a71",
+    "historical/source/input/data/nci.json": "9b27331edbb1e194f1f90b7902a8568b18d556a8c91b8835dbdc81d44c20f6c8",
+    "historical/source/input/data/gaussian.json": "f10bf4b59f3484d7f82701e42d428939a141c2faaa301be5855988676567818d",
+    "historical/source/input/data/archive_pairs.json": "0e9c243bcf660aef08ecb671601309f450930a625fb11a32e16e27fe1fcc5362",
+    "historical/analysis/reference_verifier/src/reference_verifier/__init__.py": "96a39e263708f9127088816a6d4a314ae8eb345ef164a5b32619793d647a9898",
+    "historical/analysis/reference_verifier/src/reference_verifier/__main__.py": "b9c6fd00a0226093157994c95901d3d5dd570639bee37a04257899e2c1f94ed3",
+    "historical/analysis/reference_verifier/src/reference_verifier/cli.py": "c1e0fe728c68dc8f2b79e6c44bfaf0692e780ea0f1cbdfc44dcbc2c5c85fda9d",
+    "historical/analysis/reference_verifier/src/reference_verifier/formats.py": "35fc109a1ca4827b823fa33c673b1f99a7f0762be629fa93996c5c4810febaf2",
+    "historical/analysis/reference_verifier/src/reference_verifier/integer.py": "fdbfd62bea718a5808014f5db1627b6239e7218871839db6b9b154c6f8cb1deb",
+    "historical/analysis/reference_verifier/src/reference_verifier/proof.py": "d9e30d30b93b037d2592bbecd8146dcd1eb6a0cb525ee00491dd600515f6db90",
+    "historical/analysis/reference_verifier/src/reference_verifier/ratio.py": "ec3e1ffe13ef9312ae58347c1e6ce1a11536b8ed28c6039f6c2b7df5d376f89b",
+    "historical/analysis/reference_verifier/src/reference_verifier/storage.py": "7fafec496ad67b4a081745f2823027cd702725a7e434f0098b094e075ff71241",
+    "historical/analysis/reference_verifier/src/reference_verifier/masses.json": "1611643588ca260ae9a0158387e6fc82f0dfd89fa17e3c89f033ea9b522e0bc8"
+  },
+  "workers": 5,
+  "output_sha256": {
+    "ratios.csv": "265dc3513a869160dd6bdf8f76e8fe7b1dce60b7212564acbd899f1e4fc86213",
+    "witnesses.csv": "ff9192e0172cd815572c62ebdfda4a66b388261fc820b45292128fa168daa725"
+  },
+  "representative_count": 51723,
+  "ordered": {
+    "1": {
+      "certain": 6897,
+      "counterexample": 43694,
+      "undetermined": 1132,
+      "excluded": 0
+    },
+    "10": {
+      "certain": 50003,
+      "counterexample": 1546,
+      "undetermined": 174,
+      "excluded": 0
+    },
+    "100": {
+      "certain": 51661,
+      "counterexample": 44,
+      "undetermined": 18,
+      "excluded": 0
+    }
+  },
+  "matched": {
+    "1": {
+      "certain": 6897,
+      "counterexample": 43638,
+      "undetermined": 1132,
+      "excluded": 56
+    },
+    "10": {
+      "certain": 50004,
+      "counterexample": 1487,
+      "undetermined": 176,
+      "excluded": 56
+    },
+    "100": {
+      "certain": 51658,
+      "counterexample": 9,
+      "undetermined": 0,
+      "excluded": 56
+    }
+  },
+  "established_assignments": {
+    "ABC": 51616,
+    "ACB": 37,
+    "BAC": 14
+  },
+  "files_excluded": 11,
+  "levels_ppm": [
+    1,
+    10,
+    100
+  ],
+  "original_reversals": 0
+}

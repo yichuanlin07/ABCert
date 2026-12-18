@@ -1,0 +1,1344 @@
+{
+  "start": "2026-12-18T13:02:28-05:00",
+  "script_sha256": "6fe1b9f23fed5748eb89ff329a677d5d8312b370422fa586466b169e46a9d2b3",
+  "executable_sha256": "0743348645e8ff4fcbaed7939eee9611525286c5d6fe73a7a76b09be829ca4db",
+  "haskell_program": "abcert 0.1.0rc1",
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "reference": "reference_verifier/src/reference_verifier",
+  "reference_sha256": {
+    "__init__.py": "96a39e263708f9127088816a6d4a314ae8eb345ef164a5b32619793d647a9898",
+    "__main__.py": "b9c6fd00a0226093157994c95901d3d5dd570639bee37a04257899e2c1f94ed3",
+    "cli.py": "c1e0fe728c68dc8f2b79e6c44bfaf0692e780ea0f1cbdfc44dcbc2c5c85fda9d",
+    "formats.py": "35fc109a1ca4827b823fa33c673b1f99a7f0762be629fa93996c5c4810febaf2",
+    "integer.py": "fdbfd62bea718a5808014f5db1627b6239e7218871839db6b9b154c6f8cb1deb",
+    "masses.json": "1611643588ca260ae9a0158387e6fc82f0dfd89fa17e3c89f033ea9b522e0bc8",
+    "proof.py": "a266a82db877246e24f89adf933859763b889b3c42bfee9dbc7ebadf0bf15760",
+    "ratio.py": "ec3e1ffe13ef9312ae58347c1e6ce1a11536b8ed28c6039f6c2b7df5d376f89b",
+    "storage.py": "ff542e28eb5c1c9557b7c2ba4e05ac3270bcc3f55a25b093867fd2bb978fb5af"
+  },
+  "input_sha256": {
+    "examples/water.xyz": "d52730edbd4c08a9d1389e1138e0a0dd966e3db82f3222d5328ee686f68d845e",
+    "examples/water_6.xyz": "3fef5c66a9a66940458934350ca064eab99866f44e7a97f72ccd93887b53efaf",
+    "inputs/14208.sdf": "38c3a47602d795171367d1c2d755b5418628be618f75bed983c642dff2fa985f",
+    "inputs/17954.xyz": "953ae342e49e0f77a181df9fa982cbe66a35f6b061de3c1d04c1070dbcee16f8",
+    "inputs/42139.xyz": "3478d5b784db343450103390da82f77b34292f9e3824a390ca4bf853b56639ca",
+    "linear.xyz": "846cb8a41ac3d186714352b1f3228b103ebe81803be2d7887b46fee545c34913",
+    "bent.xyz": "7b9a8b0c31256809829f29f74bde15334de45fb8aa18028e203d9eef22bfec51",
+    "gap.xyz": "46d6645fcc437733c857702bedfdca44368c0f387ec375b7541c1e2a88d3dbe1",
+    "infeasible.xyz": "03f065aafe7ff112a9a698c36b204beea6a702a7cdda8ef85c007d98e4350e76"
+  },
+  "seed": null,
+  "tolerance_ppm": 100,
+  "cases": [
+    {
+      "file": "water.xyz",
+      "digits": 4,
+      "model": "direct",
+      "python_to_haskell": {
+        "verified": true,
+        "payload_sha256": "3aaccdd3d07d8a09afbc15af343a42eef410629a1cac10ab3883791868360e57"
+      },
+      "haskell_to_python": {
+        "verified": true,
+        "payload_sha256": "3aaccdd3d07d8a09afbc15af343a42eef410629a1cac10ab3883791868360e57"
+      },
+      "status": "counterexample",
+      "assessed_constants": "ABC",
+      "reason": null,
+      "infeasible": [],
+      "axes": {
+        "A": {
+          "status": "counterexample",
+          "trial_ppm": "342.902697",
+          "upper_ppm": "343.098523"
+        },
+        "B": {
+          "status": "counterexample",
+          "trial_ppm": "132.120891",
+          "upper_ppm": "132.286645"
+        },
+        "C": {
+          "status": "counterexample",
+          "trial_ppm": "204.904650",
+          "upper_ppm": "204.983282"
+        }
+      }
+    },
+    {
+      "file": "water.xyz",
+      "digits": 4,
+      "model": "truncate",
+      "python_to_haskell": {
+        "verified": true,
+        "payload_sha256": "9b395ee773537193c8e5a7387a4b7051e9b1ab8070ebafc40f4c28bc7ab7c609"
+      },
+      "haskell_to_python": {
+        "verified": true,
+        "payload_sha256": "9b395ee773537193c8e5a7387a4b7051e9b1ab8070ebafc40f4c28bc7ab7c609"
+      },
+      "status": "counterexample",
+      "assessed_constants": "ABC",
+      "reason": null,
+      "infeasible": [],
+      "axes": {
+        "A": {
+          "status": "counterexample",
+          "trial_ppm": "685.864176",
+          "upper_ppm": "686.482183"
+        },
+        "B": {
+          "status": "counterexample",
+          "trial_ppm": "264.250510",
+          "upper_ppm": "264.672748"
+        },
+        "C": {
+          "status": "counterexample",
+          "trial_ppm": "409.835311",
+          "upper_ppm": "410.099605"
+        }
+      }
+    },
+    {
+      "file": "water.xyz",
+      "digits": 4,
+      "model": "binary32",
+      "python_to_haskell": {
+        "verified": true,
+        "payload_sha256": "a0a176d77a87ee9684821a2a4d3a971ddb66a50225f70efa95c3011fcd17cc8c"
+      },
+      "haskell_to_python": {
+        "verified": true,
+        "payload_sha256": "a0a176d77a87ee9684821a2a4d3a971ddb66a50225f70efa95c3011fcd17cc8c"
+      },
+      "status": "counterexample",
+      "assessed_constants": "ABC",
+      "reason": null,
+      "infeasible": [],
+      "axes": {
+        "A": {
+          "status": "counterexample",
+          "trial_ppm": "342.816311",
+          "upper_ppm": "343.408340"
+        },
+        "B": {
+          "status": "counterexample",
+          "trial_ppm": "132.102398",
+          "upper_ppm": "132.406175"
+        },
+        "C": {
+          "status": "counterexample",
+          "trial_ppm": "204.837882",
+          "upper_ppm": "205.168343"
+        }
+      }
+    },
+    {
+      "file": "water.xyz",
+      "digits": 4,
+      "model": "unknown",
+      "python_to_haskell": {
+        "verified": true,
+        "payload_sha256": "2d964505c2a025790734510fadf02805727a5589cc965a05765047451a3310e5"
+      },
+      "haskell_to_python": {
+        "verified": true,
+        "payload_sha256": "2d964505c2a025790734510fadf02805727a5589cc965a05765047451a3310e5"
+      },
+      "status": "counterexample",
+      "assessed_constants": "ABC",
+      "reason": null,
+      "infeasible": [],
+      "axes": {
+        "A": {
+          "status": "counterexample",
+          "trial_ppm": "685.864176",
+          "upper_ppm": "686.482183"
+        },
+        "B": {
+          "status": "counterexample",
+          "trial_ppm": "264.250510",
+          "upper_ppm": "264.672748"
+        },
+        "C": {
+          "status": "counterexample",
+          "trial_ppm": "409.835311",
+          "upper_ppm": "410.099605"
+        }
+      }
+    },
+    {
+      "file": "water.xyz",
+      "digits": 4,
+      "model": "ratio",
+      "atom": 2,
+      "mass_u": "2.014101778",
+      "python_to_haskell": {
+        "verified": true,
+        "payload_sha256": "2f2f7a5182dca0f769125aa64efdbdc85e33c9aa7f981b815a1d4a3b7dd74989"
+      },
+      "haskell_to_python": {
+        "verified": true,
+        "payload_sha256": "011d0cba6b9dff48c4ba32dcedb989a796e168a6798624b0f859b3d64a8cc18b"
+      },
+      "upper_ppm": {
+        "A": "185.388065",
+        "B": "183.044934",
+        "C": "72.448645"
+      }
+    },
+    {
+      "file": "water_6.xyz",
+      "digits": 6,
+      "model": "direct",
+      "python_to_haskell": {
+        "verified": true,
+        "payload_sha256": "75b7ecebbb71a7ccb391e6ff0d465fbee7c3d97b210688f2c3187661610e2fc3"
+      },
+      "haskell_to_python": {
+        "verified": true,
+        "payload_sha256": "75b7ecebbb71a7ccb391e6ff0d465fbee7c3d97b210688f2c3187661610e2fc3"
+      },
+      "status": "certain",
+      "assessed_constants": "ABC",
+      "reason": null,
+      "infeasible": [],
+      "axes": {
+        "A": {
+          "status": "certain",
+          "trial_ppm": "3.428542",
+          "upper_ppm": "3.428596"
+        },
+        "B": {
+          "status": "certain",
+          "trial_ppm": "1.321080",
+          "upper_ppm": "1.321110"
+        },
+        "C": {
+          "status": "certain",
+          "trial_ppm": "2.048787",
+          "upper_ppm": "2.048816"
+        }
+      }
+    },
+    {
+      "file": "water_6.xyz",
+      "digits": 6,
+      "model": "truncate",
+      "python_to_haskell": {
+        "verified": true,
+        "payload_sha256": "d2863a96f7929f295937e14e1fa5c2fe5867c1b4f6a2364ecddc3ab9f3398a69"
+      },
+      "haskell_to_python": {
+        "verified": true,
+        "payload_sha256": "d2863a96f7929f295937e14e1fa5c2fe5867c1b4f6a2364ecddc3ab9f3398a69"
+      },
+      "status": "certain",
+      "assessed_constants": "ABC",
+      "reason": null,
+      "infeasible": [],
+      "axes": {
+        "A": {
+          "status": "certain",
+          "trial_ppm": "6.857089",
+          "upper_ppm": "6.857220"
+        },
+        "B": {
+          "status": "certain",
+          "trial_ppm": "2.642161",
+          "upper_ppm": "2.642230"
+        },
+        "C": {
+          "status": "certain",
+          "trial_ppm": "4.097576",
+          "upper_ppm": "4.097644"
+        }
+      }
+    },
+    {
+      "file": "water_6.xyz",
+      "digits": 6,
+      "model": "binary32",
+      "python_to_haskell": {
+        "verified": true,
+        "payload_sha256": "8a87d45602593cdb384cc11b241d84268fb490ca80d54de3b46b88e8c22e8c5f"
+      },
+      "haskell_to_python": {
+        "verified": true,
+        "payload_sha256": "8a87d45602593cdb384cc11b241d84268fb490ca80d54de3b46b88e8c22e8c5f"
+      },
+      "status": "certain",
+      "assessed_constants": "ABC",
+      "reason": null,
+      "infeasible": [],
+      "axes": {
+        "A": {
+          "status": "certain",
+          "trial_ppm": "3.348233",
+          "upper_ppm": "3.737979"
+        },
+        "B": {
+          "status": "certain",
+          "trial_ppm": "1.279738",
+          "upper_ppm": "1.440323"
+        },
+        "C": {
+          "status": "certain",
+          "trial_ppm": "1.993990",
+          "upper_ppm": "2.233692"
+        }
+      }
+    },
+    {
+      "file": "water_6.xyz",
+      "digits": 6,
+      "model": "unknown",
+      "python_to_haskell": {
+        "verified": true,
+        "payload_sha256": "876cc79b510938030028c47c9eb95545cc48c00e8943be2287706385bab90925"
+      },
+      "haskell_to_python": {
+        "verified": true,
+        "payload_sha256": "876cc79b510938030028c47c9eb95545cc48c00e8943be2287706385bab90925"
+      },
+      "status": "certain",
+      "assessed_constants": "ABC",
+      "reason": null,
+      "infeasible": [],
+      "axes": {
+        "A": {
+          "status": "certain",
+          "trial_ppm": "6.857089",
+          "upper_ppm": "6.857220"
+        },
+        "B": {
+          "status": "certain",
+          "trial_ppm": "2.642161",
+          "upper_ppm": "2.642230"
+        },
+        "C": {
+          "status": "certain",
+          "trial_ppm": "4.097576",
+          "upper_ppm": "4.097644"
+        }
+      }
+    },
+    {
+      "file": "water_6.xyz",
+      "digits": 6,
+      "model": "ratio",
+      "atom": 1,
+      "mass_u": "17.999161",
+      "python_to_haskell": {
+        "verified": true,
+        "payload_sha256": "98ba3f74e9e8d23798d60964dac826e44f040f19801ed3e74f6aa15730929193"
+      },
+      "haskell_to_python": {
+        "verified": true,
+        "payload_sha256": "98ba3f74e9e8d23798d60964dac826e44f040f19801ed3e74f6aa15730929193"
+      },
+      "upper_ppm": {
+        "A": "0.000654",
+        "B": "0.000348",
+        "C": "0.013694"
+      }
+    },
+    {
+      "file": "14208.sdf",
+      "digits": 4,
+      "model": "direct",
+      "python_to_haskell": {
+        "verified": true,
+        "payload_sha256": "af197e6c7d898c840a585acad8ab31c70982188c709af2339a4588f8e23dc8ee"
+      },
+      "haskell_to_python": {
+        "verified": true,
+        "payload_sha256": "b6c4da6289238282d4f3710bc1ff204e27d9102dff62c514360dabdf5f3232d9"
+      },
+      "status": "certain",
+      "assessed_constants": "ABC",
+      "reason": null,
+      "infeasible": [],
+      "axes": {
+        "A": {
+          "status": "certain",
+          "trial_ppm": "85.770196",
+          "upper_ppm": "85.798013"
+        },
+        "B": {
+          "status": "certain",
+          "trial_ppm": "75.311866",
+          "upper_ppm": "75.336476"
+        },
+        "C": {
+          "status": "certain",
+          "trial_ppm": "69.464874",
+          "upper_ppm": "69.471673"
+        }
+      }
+    },
+    {
+      "file": "14208.sdf",
+      "digits": 4,
+      "model": "truncate",
+      "python_to_haskell": {
+        "verified": true,
+        "payload_sha256": "9ba96fcc5bbb6ee00ce3ed7add56b353db0d86ac52d4ce809f99a10e7b856c3d"
+      },
+      "haskell_to_python": {
+        "verified": true,
+        "payload_sha256": "efbc139b4c0062d0328d37fadce48d38c74f2c5d2ac7ac26baa64822ba537d0d"
+      },
+      "status": "counterexample",
+      "assessed_constants": "ABC",
+      "reason": null,
+      "infeasible": [],
+      "axes": {
+        "A": {
+          "status": "counterexample",
+          "trial_ppm": "157.428956",
+          "upper_ppm": "157.433195"
+        },
+        "B": {
+          "status": "counterexample",
+          "trial_ppm": "140.676577",
+          "upper_ppm": "140.712193"
+        },
+        "C": {
+          "status": "counterexample",
+          "trial_ppm": "123.119411",
+          "upper_ppm": "123.127493"
+        }
+      }
+    },
+    {
+      "file": "14208.sdf",
+      "digits": 4,
+      "model": "binary32",
+      "python_to_haskell": {
+        "verified": true,
+        "payload_sha256": "f304c36e8d6190d86ff50c67a4ce997822d4c5fdbff800e66808f2033126800d"
+      },
+      "haskell_to_python": {
+        "verified": true,
+        "payload_sha256": "b02372bf7677591eb99e9301dad21a88119d5c8673f0be51a76b0205160ebdbe"
+      },
+      "status": "certain",
+      "assessed_constants": "ABC",
+      "reason": null,
+      "infeasible": [],
+      "axes": {
+        "A": {
+          "status": "certain",
+          "trial_ppm": "85.722712",
+          "upper_ppm": "86.104073"
+        },
+        "B": {
+          "status": "certain",
+          "trial_ppm": "75.235567",
+          "upper_ppm": "75.605221"
+        },
+        "C": {
+          "status": "certain",
+          "trial_ppm": "69.398871",
+          "upper_ppm": "69.719444"
+        }
+      }
+    },
+    {
+      "file": "14208.sdf",
+      "digits": 4,
+      "model": "unknown",
+      "python_to_haskell": {
+        "verified": true,
+        "payload_sha256": "5c2d90c0ec3bc4e2cedf0221e09ef431ff837e0ecc01636a96eb5354c14e11e8"
+      },
+      "haskell_to_python": {
+        "verified": true,
+        "payload_sha256": "e2f7d0e9144bd5d29a500829cd6775842cfb0f55d591af19ca4090acb859b8a9"
+      },
+      "status": "counterexample",
+      "assessed_constants": "ABC",
+      "reason": null,
+      "infeasible": [],
+      "axes": {
+        "A": {
+          "status": "counterexample",
+          "trial_ppm": "157.428956",
+          "upper_ppm": "157.433195"
+        },
+        "B": {
+          "status": "counterexample",
+          "trial_ppm": "140.676577",
+          "upper_ppm": "140.712193"
+        },
+        "C": {
+          "status": "counterexample",
+          "trial_ppm": "123.119411",
+          "upper_ppm": "123.127493"
+        }
+      }
+    },
+    {
+      "file": "14208.sdf",
+      "digits": 4,
+      "model": "ratio",
+      "atom": 6,
+      "mass_u": "15.0001089",
+      "python_to_haskell": {
+        "verified": true,
+        "payload_sha256": "185cb9c586cb2bc33d1e4f051ec8461f7f1d8f8e89fd2e92952b215ead62b8e1"
+      },
+      "haskell_to_python": {
+        "verified": true,
+        "payload_sha256": "a011c823d33fb660d8248906c14b1573f93f4401941461334099161a8d57311a"
+      },
+      "upper_ppm": {
+        "A": "1.877216",
+        "B": "1.596095",
+        "C": "0.293853"
+      }
+    },
+    {
+      "file": "17954.xyz",
+      "digits": 4,
+      "model": "direct",
+      "python_to_haskell": {
+        "verified": true,
+        "payload_sha256": "0bf1e2a23303038dc4557d1324bb3168109c5d363fbd00a9330ae22cd420a6b3"
+      },
+      "haskell_to_python": {
+        "verified": true,
+        "payload_sha256": "d73608cf2918d2db184d6680f77a3b1095519ac6de51bcc01e1e37f31dd37cac"
+      },
+      "status": "counterexample",
+      "assessed_constants": "ABC",
+      "reason": null,
+      "infeasible": [],
+      "axes": {
+        "A": {
+          "status": "counterexample",
+          "trial_ppm": "109.202543",
+          "upper_ppm": "129.015749"
+        },
+        "B": {
+          "status": "counterexample",
+          "trial_ppm": "105.763341",
+          "upper_ppm": "129.022947"
+        },
+        "C": {
+          "status": "certain",
+          "trial_ppm": "86.319995",
+          "upper_ppm": "86.325322"
+        }
+      }
+    },
+    {
+      "file": "17954.xyz",
+      "digits": 4,
+      "model": "truncate",
+      "python_to_haskell": {
+        "verified": true,
+        "payload_sha256": "28cff6f001bba806806f8b6a7c01c2022f97571c0c2049a24cbea489417b5be0"
+      },
+      "haskell_to_python": {
+        "verified": true,
+        "payload_sha256": "14661cd22e932ec97beb3b63ad9ce964b3dbefeabb93c05ab2b8acf0ead2f45a"
+      },
+      "status": "counterexample",
+      "assessed_constants": "ABC",
+      "reason": null,
+      "infeasible": [],
+      "axes": {
+        "A": {
+          "status": "counterexample",
+          "trial_ppm": "119.040715",
+          "upper_ppm": "167.828371"
+        },
+        "B": {
+          "status": "counterexample",
+          "trial_ppm": "150.574687",
+          "upper_ppm": "228.292943"
+        },
+        "C": {
+          "status": "counterexample",
+          "trial_ppm": "144.720075",
+          "upper_ppm": "144.727844"
+        }
+      }
+    },
+    {
+      "file": "17954.xyz",
+      "digits": 4,
+      "model": "binary32",
+      "python_to_haskell": {
+        "verified": true,
+        "payload_sha256": "52c7a7be5daae17cea504fd9c6e6dcc1175953f502370ddfb5b43e4e7577d9ca"
+      },
+      "haskell_to_python": {
+        "verified": true,
+        "payload_sha256": "3dd3266d31db8f7646f4c90e12398137ac490ecf1959ffe01ec001d1994d914e"
+      },
+      "status": "counterexample",
+      "assessed_constants": "ABC",
+      "reason": null,
+      "infeasible": [],
+      "axes": {
+        "A": {
+          "status": "counterexample",
+          "trial_ppm": "109.072871",
+          "upper_ppm": "129.623603"
+        },
+        "B": {
+          "status": "counterexample",
+          "trial_ppm": "105.650742",
+          "upper_ppm": "129.630875"
+        },
+        "C": {
+          "status": "certain",
+          "trial_ppm": "86.237950",
+          "upper_ppm": "86.732086"
+        }
+      }
+    },
+    {
+      "file": "17954.xyz",
+      "digits": 4,
+      "model": "unknown",
+      "python_to_haskell": {
+        "verified": true,
+        "payload_sha256": "84b50bcdd0960fc0f3ec8af7fc2b82a463d06777e03bcb36cf23661a9cc72068"
+      },
+      "haskell_to_python": {
+        "verified": true,
+        "payload_sha256": "dfd395c7d02d3157c83298c7de05156307fbf734c440a7af8e3c8d775f4edcfb"
+      },
+      "status": "counterexample",
+      "assessed_constants": "ABC",
+      "reason": null,
+      "infeasible": [],
+      "axes": {
+        "A": {
+          "status": "counterexample",
+          "trial_ppm": "119.040715",
+          "upper_ppm": "167.828371"
+        },
+        "B": {
+          "status": "counterexample",
+          "trial_ppm": "150.574687",
+          "upper_ppm": "228.292943"
+        },
+        "C": {
+          "status": "counterexample",
+          "trial_ppm": "144.720075",
+          "upper_ppm": "144.727844"
+        }
+      }
+    },
+    {
+      "file": "17954.xyz",
+      "digits": 4,
+      "model": "ratio",
+      "atom": 1,
+      "mass_u": "13.00335484",
+      "python_to_haskell": {
+        "verified": true,
+        "payload_sha256": "f668f179626bb29b7ccd99dbf8639e9428b99ab73311329ac9898e35905907b0"
+      },
+      "haskell_to_python": {
+        "verified": true,
+        "payload_sha256": "a1d54446ad6f0f3125d696c5a65b7dd0ad648d74316f2676bb7a7de1d2c7c111"
+      },
+      "upper_ppm": {
+        "A": "258.656364",
+        "B": "257.666291",
+        "C": "1.517130"
+      }
+    },
+    {
+      "file": "42139.xyz",
+      "digits": 4,
+      "model": "direct",
+      "python_to_haskell": {
+        "verified": true,
+        "payload_sha256": "187b80e4c205e0598498c3b85665f74feba9999fec45495c42f018c6db09d6f4"
+      },
+      "haskell_to_python": {
+        "verified": true,
+        "payload_sha256": "187b80e4c205e0598498c3b85665f74feba9999fec45495c42f018c6db09d6f4"
+      },
+      "status": "undetermined",
+      "assessed_constants": "ABC",
+      "reason": null,
+      "infeasible": [],
+      "axes": {
+        "A": {
+          "status": "undetermined",
+          "trial_ppm": "94.321785",
+          "upper_ppm": "103.034903"
+        },
+        "B": {
+          "status": "undetermined",
+          "trial_ppm": "97.598375",
+          "upper_ppm": "106.182802"
+        },
+        "C": {
+          "status": "certain",
+          "trial_ppm": "72.041339",
+          "upper_ppm": "72.045214"
+        }
+      }
+    },
+    {
+      "file": "42139.xyz",
+      "digits": 4,
+      "model": "truncate",
+      "python_to_haskell": {
+        "verified": true,
+        "payload_sha256": "86c8d793f72af7218e7bfa1b28a9d45800f82e652c09fc0e8d3bc87b2ed7ea50"
+      },
+      "haskell_to_python": {
+        "verified": true,
+        "payload_sha256": "86c8d793f72af7218e7bfa1b28a9d45800f82e652c09fc0e8d3bc87b2ed7ea50"
+      },
+      "status": "counterexample",
+      "assessed_constants": "ABC",
+      "reason": null,
+      "infeasible": [],
+      "axes": {
+        "A": {
+          "status": "counterexample",
+          "trial_ppm": "148.953032",
+          "upper_ppm": "149.203295"
+        },
+        "B": {
+          "status": "counterexample",
+          "trial_ppm": "157.094417",
+          "upper_ppm": "168.618973"
+        },
+        "C": {
+          "status": "counterexample",
+          "trial_ppm": "127.061009",
+          "upper_ppm": "127.066204"
+        }
+      }
+    },
+    {
+      "file": "42139.xyz",
+      "digits": 4,
+      "model": "binary32",
+      "python_to_haskell": {
+        "verified": true,
+        "payload_sha256": "14e4060179f9ed8e507b1a6ec62b65feecd775b480f255eac57bd3c05639643b"
+      },
+      "haskell_to_python": {
+        "verified": true,
+        "payload_sha256": "14e4060179f9ed8e507b1a6ec62b65feecd775b480f255eac57bd3c05639643b"
+      },
+      "status": "undetermined",
+      "assessed_constants": "ABC",
+      "reason": null,
+      "infeasible": [],
+      "axes": {
+        "A": {
+          "status": "undetermined",
+          "trial_ppm": "94.225514",
+          "upper_ppm": "103.660160"
+        },
+        "B": {
+          "status": "undetermined",
+          "trial_ppm": "97.486513",
+          "upper_ppm": "106.824358"
+        },
+        "C": {
+          "status": "certain",
+          "trial_ppm": "71.956166",
+          "upper_ppm": "72.449140"
+        }
+      }
+    },
+    {
+      "file": "42139.xyz",
+      "digits": 4,
+      "model": "unknown",
+      "python_to_haskell": {
+        "verified": true,
+        "payload_sha256": "3013dd87c54ce28e86f4a8c1545fa295914cc2bc4726705edcee1e208634e96f"
+      },
+      "haskell_to_python": {
+        "verified": true,
+        "payload_sha256": "3013dd87c54ce28e86f4a8c1545fa295914cc2bc4726705edcee1e208634e96f"
+      },
+      "status": "counterexample",
+      "assessed_constants": "ABC",
+      "reason": null,
+      "infeasible": [],
+      "axes": {
+        "A": {
+          "status": "counterexample",
+          "trial_ppm": "148.953032",
+          "upper_ppm": "149.203295"
+        },
+        "B": {
+          "status": "counterexample",
+          "trial_ppm": "157.094417",
+          "upper_ppm": "168.618973"
+        },
+        "C": {
+          "status": "counterexample",
+          "trial_ppm": "127.061009",
+          "upper_ppm": "127.066204"
+        }
+      }
+    },
+    {
+      "file": "42139.xyz",
+      "digits": 4,
+      "model": "ratio",
+      "atom": 10,
+      "mass_u": "2.014101778",
+      "python_to_haskell": {
+        "verified": true,
+        "payload_sha256": "fa5070927c6d47afa806048d3f9170f61af85d02ac0b9be5fa7defb54f1f6277"
+      },
+      "haskell_to_python": {
+        "verified": true,
+        "payload_sha256": "89d669cc2c8e25189a4a93376fc7e40de9ee2c14ffe3bf0702bcb764dca2fd5e"
+      },
+      "upper_ppm": {
+        "A": "224.996500",
+        "B": "223.483285",
+        "C": "2.188145"
+      }
+    },
+    {
+      "file": "linear.xyz",
+      "digits": 6,
+      "model": "direct",
+      "python_to_haskell": {
+        "verified": true,
+        "payload_sha256": "2db9995462f0d1e76dd75f45f0e6c715ea1d7540c7cf7cb40058d128fced7622"
+      },
+      "haskell_to_python": {
+        "verified": true,
+        "payload_sha256": "2db9995462f0d1e76dd75f45f0e6c715ea1d7540c7cf7cb40058d128fced7622"
+      },
+      "status": "certain",
+      "assessed_constants": "BC",
+      "reason": "transverse_only",
+      "infeasible": [],
+      "axes": {
+        "A": {
+          "status": "not_applicable",
+          "trial_ppm": null,
+          "upper_ppm": null
+        },
+        "B": {
+          "status": "certain",
+          "trial_ppm": "0.833325",
+          "upper_ppm": "0.833335"
+        },
+        "C": {
+          "status": "certain",
+          "trial_ppm": "0.833325",
+          "upper_ppm": "0.833335"
+        }
+      }
+    },
+    {
+      "file": "linear.xyz",
+      "digits": 6,
+      "model": "truncate",
+      "python_to_haskell": {
+        "verified": true,
+        "payload_sha256": "5d0796e56fe6878323ccbe9a19d94318054c77c80f3a3e300ecefae79417e838"
+      },
+      "haskell_to_python": {
+        "verified": true,
+        "payload_sha256": "5d0796e56fe6878323ccbe9a19d94318054c77c80f3a3e300ecefae79417e838"
+      },
+      "status": "certain",
+      "assessed_constants": "BC",
+      "reason": "transverse_only",
+      "infeasible": [],
+      "axes": {
+        "A": {
+          "status": "not_applicable",
+          "trial_ppm": null,
+          "upper_ppm": null
+        },
+        "B": {
+          "status": "certain",
+          "trial_ppm": "1.666650",
+          "upper_ppm": "1.666671"
+        },
+        "C": {
+          "status": "certain",
+          "trial_ppm": "1.666650",
+          "upper_ppm": "1.666671"
+        }
+      }
+    },
+    {
+      "file": "linear.xyz",
+      "digits": 6,
+      "model": "binary32",
+      "python_to_haskell": {
+        "verified": true,
+        "payload_sha256": "d1f6a5d8b759bd19b3dfa9b1c76b1f7014405ffd256cd7b6a508ad3e08665143"
+      },
+      "haskell_to_python": {
+        "verified": true,
+        "payload_sha256": "d1f6a5d8b759bd19b3dfa9b1c76b1f7014405ffd256cd7b6a508ad3e08665143"
+      },
+      "status": "certain",
+      "assessed_constants": "BC",
+      "reason": "transverse_only",
+      "infeasible": [],
+      "axes": {
+        "A": {
+          "status": "not_applicable",
+          "trial_ppm": null,
+          "upper_ppm": null
+        },
+        "B": {
+          "status": "certain",
+          "trial_ppm": "0.715255",
+          "upper_ppm": "0.952544"
+        },
+        "C": {
+          "status": "certain",
+          "trial_ppm": "0.715255",
+          "upper_ppm": "0.952545"
+        }
+      }
+    },
+    {
+      "file": "linear.xyz",
+      "digits": 6,
+      "model": "unknown",
+      "python_to_haskell": {
+        "verified": true,
+        "payload_sha256": "8ce5e9421c7d202abc068d1ae9d9fef1501f646c81e5ceb61256b53331c419a7"
+      },
+      "haskell_to_python": {
+        "verified": true,
+        "payload_sha256": "8ce5e9421c7d202abc068d1ae9d9fef1501f646c81e5ceb61256b53331c419a7"
+      },
+      "status": "certain",
+      "assessed_constants": "BC",
+      "reason": "transverse_only",
+      "infeasible": [],
+      "axes": {
+        "A": {
+          "status": "not_applicable",
+          "trial_ppm": null,
+          "upper_ppm": null
+        },
+        "B": {
+          "status": "certain",
+          "trial_ppm": "1.666650",
+          "upper_ppm": "1.666671"
+        },
+        "C": {
+          "status": "certain",
+          "trial_ppm": "1.666650",
+          "upper_ppm": "1.666671"
+        }
+      }
+    },
+    {
+      "file": "bent.xyz",
+      "digits": 6,
+      "model": "direct",
+      "python_to_haskell": {
+        "verified": true,
+        "payload_sha256": "e6494341e7af90f7b44e2d1cf68bc4c23049c6a808271db061a9f748361c8b6a"
+      },
+      "haskell_to_python": {
+        "verified": true,
+        "payload_sha256": "e6494341e7af90f7b44e2d1cf68bc4c23049c6a808271db061a9f748361c8b6a"
+      },
+      "status": "certain",
+      "assessed_constants": "BC",
+      "reason": "transverse_only",
+      "infeasible": [],
+      "axes": {
+        "A": {
+          "status": "not_applicable",
+          "trial_ppm": null,
+          "upper_ppm": null
+        },
+        "B": {
+          "status": "certain",
+          "trial_ppm": "0.833325",
+          "upper_ppm": "0.833335"
+        },
+        "C": {
+          "status": "certain",
+          "trial_ppm": "0.833325",
+          "upper_ppm": "0.833335"
+        }
+      }
+    },
+    {
+      "file": "bent.xyz",
+      "digits": 6,
+      "model": "truncate",
+      "python_to_haskell": {
+        "verified": true,
+        "payload_sha256": "2e79631d665c8149e5fcf37f3a07e29383dfa69858da632dd89dc822fb137718"
+      },
+      "haskell_to_python": {
+        "verified": true,
+        "payload_sha256": "2e79631d665c8149e5fcf37f3a07e29383dfa69858da632dd89dc822fb137718"
+      },
+      "status": "certain",
+      "assessed_constants": "BC",
+      "reason": "transverse_only",
+      "infeasible": [],
+      "axes": {
+        "A": {
+          "status": "not_applicable",
+          "trial_ppm": null,
+          "upper_ppm": null
+        },
+        "B": {
+          "status": "certain",
+          "trial_ppm": "1.666650",
+          "upper_ppm": "1.666671"
+        },
+        "C": {
+          "status": "certain",
+          "trial_ppm": "1.666652",
+          "upper_ppm": "1.666672"
+        }
+      }
+    },
+    {
+      "file": "bent.xyz",
+      "digits": 6,
+      "model": "binary32",
+      "python_to_haskell": {
+        "verified": true,
+        "payload_sha256": "88b7525027189dfa369fc0c30523d6c660f27101053ad30d28cf994a1f283bf4"
+      },
+      "haskell_to_python": {
+        "verified": true,
+        "payload_sha256": "88b7525027189dfa369fc0c30523d6c660f27101053ad30d28cf994a1f283bf4"
+      },
+      "status": "certain",
+      "assessed_constants": "BC",
+      "reason": "transverse_only",
+      "infeasible": [],
+      "axes": {
+        "A": {
+          "status": "not_applicable",
+          "trial_ppm": null,
+          "upper_ppm": null
+        },
+        "B": {
+          "status": "certain",
+          "trial_ppm": "0.715255",
+          "upper_ppm": "0.952544"
+        },
+        "C": {
+          "status": "certain",
+          "trial_ppm": "0.715255",
+          "upper_ppm": "0.952545"
+        }
+      }
+    },
+    {
+      "file": "bent.xyz",
+      "digits": 6,
+      "model": "unknown",
+      "python_to_haskell": {
+        "verified": true,
+        "payload_sha256": "f2099aaf1c307e345a4b95043849f88a62d9b2d1a1be121ed40e5dca86674564"
+      },
+      "haskell_to_python": {
+        "verified": true,
+        "payload_sha256": "f2099aaf1c307e345a4b95043849f88a62d9b2d1a1be121ed40e5dca86674564"
+      },
+      "status": "certain",
+      "assessed_constants": "BC",
+      "reason": "transverse_only",
+      "infeasible": [],
+      "axes": {
+        "A": {
+          "status": "not_applicable",
+          "trial_ppm": null,
+          "upper_ppm": null
+        },
+        "B": {
+          "status": "certain",
+          "trial_ppm": "1.666650",
+          "upper_ppm": "1.666671"
+        },
+        "C": {
+          "status": "certain",
+          "trial_ppm": "1.666652",
+          "upper_ppm": "1.666672"
+        }
+      }
+    },
+    {
+      "file": "gap.xyz",
+      "digits": 0,
+      "model": "direct",
+      "python_to_haskell": {
+        "verified": true,
+        "payload_sha256": "015f90f26d54a4345b9751faedf8bf0f25e86a1a2cfe12686795ff6aaa1adc0b"
+      },
+      "haskell_to_python": {
+        "verified": true,
+        "payload_sha256": "015f90f26d54a4345b9751faedf8bf0f25e86a1a2cfe12686795ff6aaa1adc0b"
+      },
+      "status": "undetermined",
+      "assessed_constants": null,
+      "reason": "unproven_transverse_gap",
+      "infeasible": [],
+      "axes": {
+        "A": {
+          "status": "undetermined",
+          "trial_ppm": null,
+          "upper_ppm": null
+        },
+        "B": {
+          "status": "undetermined",
+          "trial_ppm": null,
+          "upper_ppm": null
+        },
+        "C": {
+          "status": "undetermined",
+          "trial_ppm": null,
+          "upper_ppm": null
+        }
+      }
+    },
+    {
+      "file": "gap.xyz",
+      "digits": 0,
+      "model": "truncate",
+      "python_to_haskell": {
+        "verified": true,
+        "payload_sha256": "11da14a87b96ee779bc59a58a3a78931a7f596e83785d0336f14ebf0c921ec6d"
+      },
+      "haskell_to_python": {
+        "verified": true,
+        "payload_sha256": "11da14a87b96ee779bc59a58a3a78931a7f596e83785d0336f14ebf0c921ec6d"
+      },
+      "status": "undetermined",
+      "assessed_constants": null,
+      "reason": "unproven_transverse_gap",
+      "infeasible": [],
+      "axes": {
+        "A": {
+          "status": "undetermined",
+          "trial_ppm": null,
+          "upper_ppm": null
+        },
+        "B": {
+          "status": "undetermined",
+          "trial_ppm": null,
+          "upper_ppm": null
+        },
+        "C": {
+          "status": "undetermined",
+          "trial_ppm": null,
+          "upper_ppm": null
+        }
+      }
+    },
+    {
+      "file": "gap.xyz",
+      "digits": 0,
+      "model": "binary32",
+      "python_to_haskell": {
+        "verified": true,
+        "payload_sha256": "229aeafd049613d832bae173cdc5387a024e3a17054160f36d0b0c9115cbc0ba"
+      },
+      "haskell_to_python": {
+        "verified": true,
+        "payload_sha256": "229aeafd049613d832bae173cdc5387a024e3a17054160f36d0b0c9115cbc0ba"
+      },
+      "status": "undetermined",
+      "assessed_constants": null,
+      "reason": "unproven_transverse_gap",
+      "infeasible": [],
+      "axes": {
+        "A": {
+          "status": "undetermined",
+          "trial_ppm": null,
+          "upper_ppm": null
+        },
+        "B": {
+          "status": "undetermined",
+          "trial_ppm": null,
+          "upper_ppm": null
+        },
+        "C": {
+          "status": "undetermined",
+          "trial_ppm": null,
+          "upper_ppm": null
+        }
+      }
+    },
+    {
+      "file": "gap.xyz",
+      "digits": 0,
+      "model": "unknown",
+      "python_to_haskell": {
+        "verified": true,
+        "payload_sha256": "cf8bfc73e767e5006098e0ca10bd12c2f0bc2724b639728a473b0811f2b17941"
+      },
+      "haskell_to_python": {
+        "verified": true,
+        "payload_sha256": "cf8bfc73e767e5006098e0ca10bd12c2f0bc2724b639728a473b0811f2b17941"
+      },
+      "status": "undetermined",
+      "assessed_constants": null,
+      "reason": "unproven_transverse_gap",
+      "infeasible": [],
+      "axes": {
+        "A": {
+          "status": "undetermined",
+          "trial_ppm": null,
+          "upper_ppm": null
+        },
+        "B": {
+          "status": "undetermined",
+          "trial_ppm": null,
+          "upper_ppm": null
+        },
+        "C": {
+          "status": "undetermined",
+          "trial_ppm": null,
+          "upper_ppm": null
+        }
+      }
+    },
+    {
+      "file": "infeasible.xyz",
+      "digits": 10,
+      "model": "direct",
+      "python_to_haskell": {
+        "verified": true,
+        "payload_sha256": "6e663c0fd9862f190b5ba8d13fff67511d5a65e0a830ff686311a0b242aaf813"
+      },
+      "haskell_to_python": {
+        "verified": true,
+        "payload_sha256": "ee1c9e992591f72780785d710777d11b5bdb3f4761063553b950f8fb0cfb1a01"
+      },
+      "status": "certain",
+      "assessed_constants": "ABC",
+      "reason": null,
+      "infeasible": [],
+      "axes": {
+        "A": {
+          "status": "certain",
+          "trial_ppm": "0.000243",
+          "upper_ppm": "0.000300"
+        },
+        "B": {
+          "status": "certain",
+          "trial_ppm": "0.000266",
+          "upper_ppm": "0.000301"
+        },
+        "C": {
+          "status": "certain",
+          "trial_ppm": "0.000199",
+          "upper_ppm": "0.000201"
+        }
+      }
+    },
+    {
+      "file": "infeasible.xyz",
+      "digits": 10,
+      "model": "truncate",
+      "python_to_haskell": {
+        "verified": true,
+        "payload_sha256": "09df09f252207ff9717970b9ffcd3a64889725aa6e698d332669b354e33c0ba6"
+      },
+      "haskell_to_python": {
+        "verified": true,
+        "payload_sha256": "7c3a80959bc3320e383b0416bc37f9211e5fd4b776aa023bd7d1f7874ccb4e62"
+      },
+      "status": "certain",
+      "assessed_constants": "ABC",
+      "reason": null,
+      "infeasible": [],
+      "axes": {
+        "A": {
+          "status": "certain",
+          "trial_ppm": "0.000399",
+          "upper_ppm": "0.000489"
+        },
+        "B": {
+          "status": "certain",
+          "trial_ppm": "0.000533",
+          "upper_ppm": "0.000601"
+        },
+        "C": {
+          "status": "certain",
+          "trial_ppm": "0.000399",
+          "upper_ppm": "0.000401"
+        }
+      }
+    },
+    {
+      "file": "infeasible.xyz",
+      "digits": 10,
+      "model": "binary32",
+      "rejected_by": [
+        "python",
+        "haskell"
+      ],
+      "reason": "no binary32 preimage"
+    },
+    {
+      "file": "infeasible.xyz",
+      "digits": 10,
+      "model": "unknown",
+      "python_to_haskell": {
+        "verified": true,
+        "payload_sha256": "2cafc02a49adce222ef6261f8cf037d68fd07b098af04002c4a7c4e418ba963c"
+      },
+      "haskell_to_python": {
+        "verified": true,
+        "payload_sha256": "1e0020d12d5226d771fee8b39b5eb389636480f85fece7e2a5a2f22e268771ac"
+      },
+      "status": "certain",
+      "assessed_constants": "ABC",
+      "reason": null,
+      "infeasible": [
+        "binary32"
+      ],
+      "axes": {
+        "A": {
+          "status": "certain",
+          "trial_ppm": "0.000399",
+          "upper_ppm": "0.000489"
+        },
+        "B": {
+          "status": "certain",
+          "trial_ppm": "0.000533",
+          "upper_ppm": "0.000601"
+        },
+        "C": {
+          "status": "certain",
+          "trial_ppm": "0.000399",
+          "upper_ppm": "0.000401"
+        }
+      }
+    }
+  ],
+  "reference_version": "0.1.0rc1",
+  "numpy": "2.5.5",
+  "end": "2026-12-18T13:02:46-05:00",
+  "summary": {
+    "python_to_haskell": 40,
+    "haskell_to_python": 40,
+    "rejected_by": 1
+  }
+}

@@ -1,0 +1,172 @@
+{
+  "payload": {
+    "version": "0.1.0rc1",
+    "input": {
+      "sha256": "d52730edbd4c08a9d1389e1138e0a0dd966e3db82f3222d5328ee686f68d845e",
+      "format": "xyz",
+      "digits": 4,
+      "elements": [
+        "O",
+        "H",
+        "H"
+      ],
+      "grid": [
+        [
+          0,
+          0,
+          2298
+        ],
+        [
+          0,
+          15138,
+          -9368
+        ],
+        [
+          0,
+          -15138,
+          -9368
+        ]
+      ],
+      "mass": [
+        3998728655,
+        251956258,
+        251956258
+      ],
+      "mass_denominator": 250000000
+    },
+    "model": "direct",
+    "tolerance": [
+      1,
+      10000
+    ],
+    "basis": [
+      [
+        0,
+        1000000000000,
+        0
+      ],
+      [
+        0,
+        0,
+        1000000000000
+      ],
+      [
+        1000000000000,
+        0,
+        0
+      ]
+    ],
+    "ticks_per_unit": 1000000000000,
+    "branches": {
+      "direct": {
+        "radius": [
+          1,
+          1
+        ],
+        "axes": {
+          "A": {
+            "trial_floor_ticks": 342902697,
+            "upper_ticks": 343098523,
+            "status": "counterexample",
+            "witness": {
+              "direction": "A",
+              "sign": 1,
+              "grid_numerator": [
+                [
+                  0,
+                  0,
+                  229899999
+                ],
+                [
+                  0,
+                  1513800000,
+                  -936899999
+                ],
+                [
+                  0,
+                  -1513800000,
+                  -936899999
+                ]
+              ],
+              "grid_denominator": 100000
+            }
+          },
+          "B": {
+            "trial_floor_ticks": 132120891,
+            "upper_ticks": 132286645,
+            "status": "counterexample",
+            "witness": {
+              "direction": "B",
+              "sign": 1,
+              "grid_numerator": [
+                [
+                  0,
+                  0,
+                  229800000
+                ],
+                [
+                  0,
+                  1513899999,
+                  -936800000
+                ],
+                [
+                  0,
+                  -1513899999,
+                  -936800000
+                ]
+              ],
+              "grid_denominator": 100000
+            }
+          },
+          "C": {
+            "trial_floor_ticks": 204904650,
+            "upper_ticks": 204983282,
+            "status": "counterexample",
+            "witness": {
+              "direction": "C",
+              "sign": 1,
+              "grid_numerator": [
+                [
+                  0,
+                  0,
+                  229899999
+                ],
+                [
+                  0,
+                  1513899999,
+                  -936899999
+                ],
+                [
+                  0,
+                  -1513899999,
+                  -936899999
+                ]
+              ],
+              "grid_denominator": 100000
+            }
+          }
+        }
+      }
+    },
+    "infeasible": [],
+    "axes": {
+      "A": {
+        "status": "counterexample",
+        "trial_floor_ticks": 342902697,
+        "upper_ticks": 343098523
+      },
+      "B": {
+        "status": "counterexample",
+        "trial_floor_ticks": 132120891,
+        "upper_ticks": 132286645
+      },
+      "C": {
+        "status": "counterexample",
+        "trial_floor_ticks": 204904650,
+        "upper_ticks": 204983282
+      }
+    },
+    "status": "counterexample"
+  },
+  "sha256": "3aaccdd3d07d8a09afbc15af343a42eef410629a1cac10ab3883791868360e57"
+}

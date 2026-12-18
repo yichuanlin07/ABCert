@@ -1,0 +1,62 @@
+{
+  "ended": "2026-12-17T19:14:43.571463-05:00",
+  "n": 133880,
+  "exclusions": [
+    4,
+    5,
+    23,
+    24,
+    486
+  ],
+  "ids": 747,
+  "counts": [
+    12108308,
+    14515,
+    389
+  ],
+  "seconds": 1.186,
+  "all": {
+    "n": 133880,
+    "pairs": 8961860260,
+    "direct_n": 131789,
+    "union_n": 133880,
+    "xyz_n": 201,
+    "sdf_n": 203,
+    "gained": 8,
+    "lost": 6,
+    "retained": 195
+  },
+  "direct": {
+    "n": 131789,
+    "pairs": 8684104366,
+    "direct_n": 131789,
+    "union_n": 131789,
+    "xyz_n": 196,
+    "sdf_n": 198,
+    "gained": 8,
+    "lost": 6,
+    "retained": 190
+  },
+  "unflagged": {
+    "n": 130826,
+    "pairs": 8557655725,
+    "direct_n": 128781,
+    "union_n": 130826,
+    "xyz_n": 152,
+    "sdf_n": 153,
+    "gained": 6,
+    "lost": 5,
+    "retained": 147
+  },
+  "subset": {
+    "n": 2048,
+    "pairs": 2096128,
+    "direct_n": 2017,
+    "union_n": 2048,
+    "xyz_n": 0,
+    "sdf_n": 0,
+    "gained": 0,
+    "lost": 0,
+    "retained": 0
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "started": "2026-12-17T19:42:06.342717-05:00",
+  "finished": "2026-12-17T19:43:30.362160-05:00",
+  "workers": 7,
+  "version": "0.1.0rc1",
+  "inputs": {
+    "candidates.json": "de32ae7329213ef83389a6e9241befaf25c5ee0ccb84d511b2de7fae375a0219",
+    "bounds.py": "7273ccf848c9310a1834bcc01f37a3ed0599b0fd7046da21a3989fb7bead5416",
+    "candidates.py": "0e98593913fac089a8eaed69f71b1a470ca347fc19000145dd466e911d8a4b77"
+  },
+  "seed": null,
+  "fine_units": 1000000000000000000000000,
+  "ticks": 1000000000000,
+  "records": 81911,
+  "compared_to_third": 749,
+  "changed": 0,
+  "output_sha256": "559649448d75b1b601c29ce9957dbe880a13c6e242271925c56360d02362448f"
+}

@@ -1,0 +1,15 @@
+[paths]
+# Directory where fetch_data.py stores downloaded third-party archives.
+# Relative paths are resolved from the study/ directory.
+# Override at runtime with the ABCERT_DATA_DIR environment variable.
+data_dir = "data"
+qm9_xyz_archive = "data/dsgdb9nsd.xyz.tar.bz2"
+qm9_uncharacterized = "data/uncharacterized.txt"
+qm9_sdf_archive = "data/gdb9.tar.gz"
+lee_raw_archive = "data/raw_outputs.tar.xz"
+lee_table_csv = "data/lee_bayesian_dataset.csv"
+rdkit_nci_smi = "data/first_5K.smi"
+
+# Optional paths for Haskell binary validation and temporary scratch space.
+abcert_exe = ""
+work_dir = ""

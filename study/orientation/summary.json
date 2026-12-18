@@ -1,0 +1,136 @@
+{
+  "executed": "2026-12-17T19:18:47.226512-05:00",
+  "version": "0.1.0rc1",
+  "python": "3.12.10",
+  "numpy": "2.5.5",
+  "seed": null,
+  "input_sha256": {
+    "historical/baseline/orientation/build.json": "d78307c2110e6f22a6ee0e1f74e48e434c419335b311d7686d63516de6228408",
+    "historical/baseline/software/logs/build.txt": "3cc6e91572ce46cdfe737ade29aa3e1968ca345629cbf47d7f16a9627b45d396",
+    "historical/baseline/software/logs/install.txt": "3fbbc66cbef250e59a0f402e12c1e0d1bfb441e0b5ee3fca3c4d69b18f89c49f",
+    "historical/baseline/software/logs/environment.txt": "785d7fbcc63b973b170fc4f0fe73717a0089c49fc43d27d8e82b0c3522b8347a",
+    "historical/baseline/software/logs/pytest.txt": "639ae975592d949cd9a2dd206819fe4c81f0887365edb22733779fc35736f0c3",
+    "historical/baseline/orientation/lee.json": "569585055a56cd903fd9da2644ec6c5d70a73502c3f4f6e9d2ecdfed90bd3053",
+    "historical/baseline/orientation/lee.csv": "d818a43c21edccfb3e7c66b92986b51669db5a14ca375634fb98a118f0eae234",
+    "historical/baseline/orientation/lee-ties.csv": "2cb6c934e42a98bf3557152644a53bbc438b63fc457a762a55b92a52b75a5979",
+    "historical/baseline/orientation/lee-paired.csv": "fbbe5b194efe3cf246cc10c6e40b8bc272abd317a9863d6ff4879a5e0e948aa0",
+    "historical/baseline/orientation/storage.json": "6b36e0bea5982c18f990302d83ed3352a6b98f70b1b52694add1805eca070065",
+    "historical/baseline/orientation/storage.csv": "7f4b465836e3022e0a158269ebf680849e467b6979b9ad284711a0110ace5bb3",
+    "historical/baseline/orientation/exceptions.csv": "89e9b4e8c932ce2a29b7918c15984216317c53d0d9a8acab96d66241ae1550ee",
+    "historical/baseline/orientation/five.json": "565b2de20625e7c00bf3a167b7fe2ccd27abebd351cfd37d8db888611a98191b",
+    "historical/baseline/orientation/five.csv": "658f649d52ac707f612f0a58a79cd763b454efa881cbb050f5e8bf8003a65ac5",
+    "historical/baseline/orientation/timings.json": "47a60b1b6190418b53e04eb70ab7cac3b9822520d1ab003f0ba8ffabed13a1ca",
+    "historical/baseline/orientation/timings.csv": "49399345a4d960df3a9bc499427f596cc25ff00915a037a4d54cb839876f37a7",
+    "historical/baseline/reference_verifier/src/reference_verifier/__init__.py": "96a39e263708f9127088816a6d4a314ae8eb345ef164a5b32619793d647a9898",
+    "historical/baseline/reference_verifier/src/reference_verifier/formats.py": "35fc109a1ca4827b823fa33c673b1f99a7f0762be629fa93996c5c4810febaf2",
+    "historical/baseline/reference_verifier/src/reference_verifier/proof.py": "d9e30d30b93b037d2592bbecd8146dcd1eb6a0cb525ee00491dd600515f6db90",
+    "historical/baseline/reference_verifier/src/reference_verifier/storage.py": "7fafec496ad67b4a081745f2823027cd702725a7e434f0098b094e075ff71241",
+    "historical/baseline/reference_verifier/src/reference_verifier/integer.py": "fdbfd62bea718a5808014f5db1627b6239e7218871839db6b9b154c6f8cb1deb",
+    "historical/baseline/reference_verifier/src/reference_verifier/masses.json": "1611643588ca260ae9a0158387e6fc82f0dfd89fa17e3c89f033ea9b522e0bc8",
+    "historical/baseline/orientation/common.py": "eb567b7893777e70c0030b044ca9879a92374001fc2ca56472b779646b2f6720",
+    "historical/baseline/orientation/summary.py": "1f6a3162d3fbf5b8a6652cceca7479864580e810f2a1e40ab741855e3b348a3f"
+  },
+  "missing_tables": {
+    "input": [
+      "1",
+      "4",
+      "11",
+      "21",
+      "31",
+      "32",
+      "50",
+      "57"
+    ],
+    "standard": [
+      "57"
+    ]
+  },
+  "linear_four_place": {
+    "input": {
+      "certain": [
+        "2",
+        "3",
+        "5",
+        "7",
+        "17"
+      ],
+      "counterexample": [
+        "0",
+        "16",
+        "18",
+        "53",
+        "59"
+      ],
+      "undetermined": []
+    },
+    "standard": {
+      "certain": [
+        "2",
+        "3",
+        "5",
+        "7",
+        "17"
+      ],
+      "counterexample": [
+        "0",
+        "16",
+        "18",
+        "53",
+        "59"
+      ],
+      "undetermined": []
+    },
+    "archive": {
+      "certain": [
+        "2",
+        "3",
+        "5",
+        "7",
+        "17"
+      ],
+      "counterexample": [
+        "0",
+        "16",
+        "18",
+        "53",
+        "59"
+      ],
+      "undetermined": []
+    }
+  },
+  "excluded_undetermined": [
+    {
+      "id": "21",
+      "digits": "4",
+      "source": "standard"
+    }
+  ],
+  "five_tie_files": [
+    "8922",
+    "52667"
+  ],
+  "largest_five_place_upper_ppm": {
+    "direct": {
+      "upper_ppm": "21.901846",
+      "id": "123254",
+      "constant": "A"
+    },
+    "truncate": {
+      "upper_ppm": "30.149821",
+      "id": "125460",
+      "constant": "A"
+    },
+    "binary32": {
+      "upper_ppm": "23.664572",
+      "id": "123254",
+      "constant": "A"
+    },
+    "unknown": {
+      "upper_ppm": "30.149821",
+      "id": "125460",
+      "constant": "A"
+    }
+  },
+  "output_sha256": {},
+  "finished": "2026-12-17T19:18:47.259019-05:00"
+}

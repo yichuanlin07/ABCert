@@ -1,0 +1,745 @@
+{
+  "executed": "2026-12-17T19:13:34.310892-05:00",
+  "version": "0.1.0rc1",
+  "python": "3.12.10",
+  "numpy": "2.5.5",
+  "seed": null,
+  "input_sha256": {
+    "historical/source/input/data/raw_outputs.tar.xz": "46793b22a0914b11affbb48540d9f9163f1d9b663ee3620727df73c575673eba",
+    "historical/source/input/data/gaussian.json": "f10bf4b59f3484d7f82701e42d428939a141c2faaa301be5855988676567818d",
+    "historical/source/input/results/log_flow.json": "9b1fcb9cbd35bdb294059754e4e6fb1c5900e2b9f55b0afe90a336c98237e2c2",
+    "historical/source/input/results/G16_excluded.json": "4b0f39959e8f4659b1c5021d2d063f9ac28f850786caaf85ed1fd9a4294b2853",
+    "historical/regression/software/logs/regression.csv": "5399a1687ead092229cf1096930f13baa53bff5a30b6aec3dd96b140d2aa2dba",
+    "historical/baseline/reference_verifier/src/reference_verifier/__init__.py": "96a39e263708f9127088816a6d4a314ae8eb345ef164a5b32619793d647a9898",
+    "historical/baseline/reference_verifier/src/reference_verifier/formats.py": "35fc109a1ca4827b823fa33c673b1f99a7f0762be629fa93996c5c4810febaf2",
+    "historical/baseline/reference_verifier/src/reference_verifier/proof.py": "d9e30d30b93b037d2592bbecd8146dcd1eb6a0cb525ee00491dd600515f6db90",
+    "historical/baseline/reference_verifier/src/reference_verifier/storage.py": "7fafec496ad67b4a081745f2823027cd702725a7e434f0098b094e075ff71241",
+    "historical/baseline/reference_verifier/src/reference_verifier/integer.py": "fdbfd62bea718a5808014f5db1627b6239e7218871839db6b9b154c6f8cb1deb",
+    "historical/baseline/reference_verifier/src/reference_verifier/masses.json": "1611643588ca260ae9a0158387e6fc82f0dfd89fa17e3c89f033ea9b522e0bc8",
+    "historical/baseline/orientation/common.py": "eb567b7893777e70c0030b044ca9879a92374001fc2ca56472b779646b2f6720",
+    "historical/baseline/orientation/lee.py": "4b0f3aab0442f59cb075d3e6739f977fa9c26879cddeb0d992cb2c7f947db6e3"
+  },
+  "cclib": "1.8.1",
+  "model": "direct",
+  "ppm": 100,
+  "source": "Last selected six-place table. Separate nearest-even four-place rewrites from each table and from archive origin where available.",
+  "actual_ppm": "Numerical ordered moment ratio against the named source. Six-place Input vs archive origin only when paired. No reference for six-place Standard.",
+  "missing": "Unavailable or absent orientations excluded from denominators. Cohorts follow archived exclusions.",
+  "logs": 82,
+  "issued_and_replayed": 378,
+  "unchanged_prior_records": 116,
+  "tables": {
+    "nonlinear_input6": {
+      "n": 58,
+      "status": {
+        "certain": 58
+      },
+      "A_status": {
+        "certain": 58
+      },
+      "B_status": {
+        "certain": 58
+      },
+      "C_status": {
+        "certain": 58
+      },
+      "ties": 0,
+      "tie_files": [],
+      "observed_n": 58,
+      "observed_excess_ids": []
+    },
+    "nonlinear_standard6": {
+      "n": 58,
+      "status": {
+        "certain": 58
+      },
+      "A_status": {
+        "certain": 58
+      },
+      "B_status": {
+        "certain": 58
+      },
+      "C_status": {
+        "certain": 58
+      },
+      "ties": 0,
+      "tie_files": [],
+      "observed_n": 0,
+      "observed_excess_ids": null
+    },
+    "nonlinear_input4": {
+      "n": 58,
+      "status": {
+        "counterexample": 43,
+        "certain": 15
+      },
+      "A_status": {
+        "counterexample": 43,
+        "certain": 15
+      },
+      "B_status": {
+        "certain": 38,
+        "counterexample": 20
+      },
+      "C_status": {
+        "certain": 42,
+        "counterexample": 16
+      },
+      "ties": 10,
+      "tie_files": [
+        "6",
+        "27",
+        "28",
+        "36",
+        "54",
+        "63",
+        "67",
+        "74"
+      ],
+      "observed_n": 58,
+      "observed_excess_ids": [
+        "10",
+        "29"
+      ]
+    },
+    "nonlinear_standard4": {
+      "n": 58,
+      "status": {
+        "counterexample": 43,
+        "certain": 15
+      },
+      "A_status": {
+        "counterexample": 43,
+        "certain": 15
+      },
+      "B_status": {
+        "certain": 42,
+        "counterexample": 16
+      },
+      "C_status": {
+        "certain": 44,
+        "counterexample": 14
+      },
+      "ties": 6,
+      "tie_files": [
+        "6",
+        "43",
+        "56",
+        "62",
+        "65"
+      ],
+      "observed_n": 58,
+      "observed_excess_ids": [
+        "10",
+        "40",
+        "41",
+        "47"
+      ]
+    },
+    "nonlinear_archive4": {
+      "n": 58,
+      "status": {
+        "counterexample": 43,
+        "certain": 15
+      },
+      "A_status": {
+        "counterexample": 43,
+        "certain": 15
+      },
+      "B_status": {
+        "certain": 38,
+        "counterexample": 20
+      },
+      "C_status": {
+        "certain": 42,
+        "counterexample": 16
+      },
+      "ties": 0,
+      "tie_files": [],
+      "observed_n": 58,
+      "observed_excess_ids": [
+        "10",
+        "28",
+        "29"
+      ]
+    },
+    "linear_input6": {
+      "n": 10,
+      "status": {
+        "certain": 10
+      },
+      "A_status": {
+        "not_applicable": 10
+      },
+      "B_status": {
+        "certain": 10
+      },
+      "C_status": {
+        "certain": 10
+      },
+      "ties": 0,
+      "tie_files": [],
+      "observed_n": 10,
+      "observed_excess_ids": []
+    },
+    "linear_standard6": {
+      "n": 10,
+      "status": {
+        "certain": 10
+      },
+      "A_status": {
+        "not_applicable": 10
+      },
+      "B_status": {
+        "certain": 10
+      },
+      "C_status": {
+        "certain": 10
+      },
+      "ties": 0,
+      "tie_files": [],
+      "observed_n": 0,
+      "observed_excess_ids": null
+    },
+    "linear_input4": {
+      "n": 10,
+      "status": {
+        "counterexample": 5,
+        "certain": 5
+      },
+      "A_status": {
+        "not_applicable": 10
+      },
+      "B_status": {
+        "counterexample": 5,
+        "certain": 5
+      },
+      "C_status": {
+        "counterexample": 5,
+        "certain": 5
+      },
+      "ties": 1,
+      "tie_files": [
+        "59"
+      ],
+      "observed_n": 10,
+      "observed_excess_ids": []
+    },
+    "linear_standard4": {
+      "n": 10,
+      "status": {
+        "counterexample": 5,
+        "certain": 5
+      },
+      "A_status": {
+        "not_applicable": 10
+      },
+      "B_status": {
+        "counterexample": 5,
+        "certain": 5
+      },
+      "C_status": {
+        "counterexample": 5,
+        "certain": 5
+      },
+      "ties": 0,
+      "tie_files": [],
+      "observed_n": 10,
+      "observed_excess_ids": []
+    },
+    "linear_archive4": {
+      "n": 10,
+      "status": {
+        "counterexample": 5,
+        "certain": 5
+      },
+      "A_status": {
+        "not_applicable": 10
+      },
+      "B_status": {
+        "counterexample": 5,
+        "certain": 5
+      },
+      "C_status": {
+        "counterexample": 5,
+        "certain": 5
+      },
+      "ties": 0,
+      "tie_files": [],
+      "observed_n": 10,
+      "observed_excess_ids": []
+    },
+    "enrolled_input6": {
+      "n": 68,
+      "status": {
+        "certain": 68
+      },
+      "A_status": {
+        "not_applicable": 10,
+        "certain": 58
+      },
+      "B_status": {
+        "certain": 68
+      },
+      "C_status": {
+        "certain": 68
+      },
+      "ties": 0,
+      "tie_files": [],
+      "observed_n": 68,
+      "observed_excess_ids": []
+    },
+    "enrolled_standard6": {
+      "n": 68,
+      "status": {
+        "certain": 68
+      },
+      "A_status": {
+        "not_applicable": 10,
+        "certain": 58
+      },
+      "B_status": {
+        "certain": 68
+      },
+      "C_status": {
+        "certain": 68
+      },
+      "ties": 0,
+      "tie_files": [],
+      "observed_n": 0,
+      "observed_excess_ids": null
+    },
+    "enrolled_input4": {
+      "n": 68,
+      "status": {
+        "counterexample": 48,
+        "certain": 20
+      },
+      "A_status": {
+        "not_applicable": 10,
+        "counterexample": 43,
+        "certain": 15
+      },
+      "B_status": {
+        "counterexample": 25,
+        "certain": 43
+      },
+      "C_status": {
+        "counterexample": 21,
+        "certain": 47
+      },
+      "ties": 11,
+      "tie_files": [
+        "6",
+        "27",
+        "28",
+        "36",
+        "54",
+        "59",
+        "63",
+        "67",
+        "74"
+      ],
+      "observed_n": 68,
+      "observed_excess_ids": [
+        "10",
+        "29"
+      ]
+    },
+    "enrolled_standard4": {
+      "n": 68,
+      "status": {
+        "counterexample": 48,
+        "certain": 20
+      },
+      "A_status": {
+        "not_applicable": 10,
+        "counterexample": 43,
+        "certain": 15
+      },
+      "B_status": {
+        "counterexample": 21,
+        "certain": 47
+      },
+      "C_status": {
+        "counterexample": 19,
+        "certain": 49
+      },
+      "ties": 6,
+      "tie_files": [
+        "6",
+        "43",
+        "56",
+        "62",
+        "65"
+      ],
+      "observed_n": 68,
+      "observed_excess_ids": [
+        "10",
+        "40",
+        "41",
+        "47"
+      ]
+    },
+    "enrolled_archive4": {
+      "n": 68,
+      "status": {
+        "counterexample": 48,
+        "certain": 20
+      },
+      "A_status": {
+        "not_applicable": 10,
+        "counterexample": 43,
+        "certain": 15
+      },
+      "B_status": {
+        "counterexample": 25,
+        "certain": 43
+      },
+      "C_status": {
+        "counterexample": 21,
+        "certain": 47
+      },
+      "ties": 0,
+      "tie_files": [],
+      "observed_n": 68,
+      "observed_excess_ids": [
+        "10",
+        "28",
+        "29"
+      ]
+    },
+    "excluded_input6": {
+      "n": 6,
+      "status": {
+        "certain": 6
+      },
+      "A_status": {
+        "certain": 5,
+        "not_applicable": 1
+      },
+      "B_status": {
+        "certain": 6
+      },
+      "C_status": {
+        "certain": 6
+      },
+      "ties": 0,
+      "tie_files": [],
+      "observed_n": 0,
+      "observed_excess_ids": null
+    },
+    "excluded_standard6": {
+      "n": 13,
+      "status": {
+        "certain": 13
+      },
+      "A_status": {
+        "certain": 12,
+        "not_applicable": 1
+      },
+      "B_status": {
+        "certain": 13
+      },
+      "C_status": {
+        "certain": 13
+      },
+      "ties": 0,
+      "tie_files": [],
+      "observed_n": 0,
+      "observed_excess_ids": null
+    },
+    "excluded_input4": {
+      "n": 6,
+      "status": {
+        "counterexample": 6
+      },
+      "A_status": {
+        "counterexample": 5,
+        "not_applicable": 1
+      },
+      "B_status": {
+        "counterexample": 2,
+        "certain": 4
+      },
+      "C_status": {
+        "counterexample": 2,
+        "certain": 4
+      },
+      "ties": 2,
+      "tie_files": [
+        "34",
+        "77"
+      ],
+      "observed_n": 6,
+      "observed_excess_ids": []
+    },
+    "excluded_standard4": {
+      "n": 13,
+      "status": {
+        "counterexample": 12,
+        "undetermined": 1
+      },
+      "A_status": {
+        "counterexample": 11,
+        "undetermined": 1,
+        "not_applicable": 1
+      },
+      "B_status": {
+        "certain": 7,
+        "counterexample": 5,
+        "undetermined": 1
+      },
+      "C_status": {
+        "certain": 7,
+        "counterexample": 6
+      },
+      "ties": 2,
+      "tie_files": [
+        "34",
+        "77"
+      ],
+      "observed_n": 13,
+      "observed_excess_ids": [
+        "50"
+      ]
+    },
+    "all_input6": {
+      "n": 74,
+      "status": {
+        "certain": 74
+      },
+      "A_status": {
+        "not_applicable": 11,
+        "certain": 63
+      },
+      "B_status": {
+        "certain": 74
+      },
+      "C_status": {
+        "certain": 74
+      },
+      "ties": 0,
+      "tie_files": [],
+      "observed_n": 68,
+      "observed_excess_ids": []
+    },
+    "all_standard6": {
+      "n": 81,
+      "status": {
+        "certain": 81
+      },
+      "A_status": {
+        "not_applicable": 11,
+        "certain": 70
+      },
+      "B_status": {
+        "certain": 81
+      },
+      "C_status": {
+        "certain": 81
+      },
+      "ties": 0,
+      "tie_files": [],
+      "observed_n": 0,
+      "observed_excess_ids": null
+    },
+    "all_input4": {
+      "n": 74,
+      "status": {
+        "counterexample": 54,
+        "certain": 20
+      },
+      "A_status": {
+        "not_applicable": 11,
+        "counterexample": 48,
+        "certain": 15
+      },
+      "B_status": {
+        "counterexample": 27,
+        "certain": 47
+      },
+      "C_status": {
+        "counterexample": 23,
+        "certain": 51
+      },
+      "ties": 13,
+      "tie_files": [
+        "6",
+        "27",
+        "28",
+        "34",
+        "36",
+        "54",
+        "59",
+        "63",
+        "67",
+        "74",
+        "77"
+      ],
+      "observed_n": 74,
+      "observed_excess_ids": [
+        "10",
+        "29"
+      ]
+    },
+    "all_standard4": {
+      "n": 81,
+      "status": {
+        "counterexample": 60,
+        "certain": 20,
+        "undetermined": 1
+      },
+      "A_status": {
+        "not_applicable": 11,
+        "counterexample": 54,
+        "certain": 15,
+        "undetermined": 1
+      },
+      "B_status": {
+        "counterexample": 26,
+        "certain": 54,
+        "undetermined": 1
+      },
+      "C_status": {
+        "counterexample": 25,
+        "certain": 56
+      },
+      "ties": 8,
+      "tie_files": [
+        "6",
+        "34",
+        "43",
+        "56",
+        "62",
+        "65",
+        "77"
+      ],
+      "observed_n": 81,
+      "observed_excess_ids": [
+        "10",
+        "40",
+        "41",
+        "47",
+        "50"
+      ]
+    },
+    "all_archive4": {
+      "n": 68,
+      "status": {
+        "counterexample": 48,
+        "certain": 20
+      },
+      "A_status": {
+        "not_applicable": 10,
+        "counterexample": 43,
+        "certain": 15
+      },
+      "B_status": {
+        "counterexample": 25,
+        "certain": 43
+      },
+      "C_status": {
+        "counterexample": 21,
+        "certain": 47
+      },
+      "ties": 0,
+      "tie_files": [],
+      "observed_n": 68,
+      "observed_excess_ids": [
+        "10",
+        "28",
+        "29"
+      ]
+    }
+  },
+  "paired": {
+    "nonlinear_6": {
+      "n": 58,
+      "file_changes": [],
+      "axis_changes": [],
+      "archive_changes": null
+    },
+    "nonlinear_4": {
+      "n": 58,
+      "file_changes": [],
+      "axis_changes": [
+        "8",
+        "14",
+        "37",
+        "43",
+        "70"
+      ],
+      "archive_changes": []
+    },
+    "linear_6": {
+      "n": 10,
+      "file_changes": [],
+      "axis_changes": [],
+      "archive_changes": null
+    },
+    "linear_4": {
+      "n": 10,
+      "file_changes": [],
+      "axis_changes": [],
+      "archive_changes": []
+    },
+    "enrolled_6": {
+      "n": 68,
+      "file_changes": [],
+      "axis_changes": [],
+      "archive_changes": null
+    },
+    "enrolled_4": {
+      "n": 68,
+      "file_changes": [],
+      "axis_changes": [
+        "8",
+        "14",
+        "37",
+        "43",
+        "70"
+      ],
+      "archive_changes": []
+    },
+    "excluded_6": {
+      "n": 6,
+      "file_changes": [],
+      "axis_changes": [],
+      "archive_changes": null
+    },
+    "excluded_4": {
+      "n": 6,
+      "file_changes": [],
+      "axis_changes": [
+        "9"
+      ],
+      "archive_changes": []
+    },
+    "all_6": {
+      "n": 74,
+      "file_changes": [],
+      "axis_changes": [],
+      "archive_changes": null
+    },
+    "all_4": {
+      "n": 74,
+      "file_changes": [],
+      "axis_changes": [
+        "8",
+        "9",
+        "14",
+        "37",
+        "43",
+        "70"
+      ],
+      "archive_changes": []
+    }
+  },
+  "output_sha256": {
+    "lee.csv": "d818a43c21edccfb3e7c66b92986b51669db5a14ca375634fb98a118f0eae234",
+    "lee-ties.csv": "2cb6c934e42a98bf3557152644a53bbc438b63fc457a762a55b92a52b75a5979",
+    "lee-paired.csv": "fbbe5b194efe3cf246cc10c6e40b8bc272abd317a9863d6ff4879a5e0e948aa0"
+  },
+  "finished": "2026-12-17T19:13:48.118496-05:00"
+}

@@ -37,9 +37,9 @@ transverseGap b r = gap > 0 && gap * gap > 16 * sq * first
     sq = r * r * fromInteger (3 * total b * total b * scale)
     gap = fromInteger (fst (moments b !! 1)) - first - 4 * sq
 
-branch :: Input -> Rows -> Bounds -> [Int] -> Rational -> String -> Either String (J,[Interval])
-branch input basis bounds axes limit model = do
-  points <- trials coords offsets basis model (digits input)
+branch :: Input -> Rows -> Bounds -> [Int] -> Rational -> String
+       -> [(Int,Integer,Rows,Integer)] -> Either String (J,[Interval])
+branch input basis bounds axes limit model points = do
   cell <- if model == "truncate" then Just <$> prepare weights coords basis True else pure Nothing
   let candidates = [(brackets (fst (inertia weights p)), d,
                       O [("direction",S (names !! axis)), ("sign",N sign),
@@ -70,7 +70,6 @@ branch input basis bounds axes limit model = do
   where
     coords = grid input
     weights = mass input
-    offsets = snd (inertia weights coords)
     transform f = rowsJSON (map (map f) coords)
     r = radius coords model
 
@@ -93,17 +92,23 @@ evaluate input basis model limit = do
       base = [("version",S version), ("input",inputJSON input), ("model",S model),
               ("tolerance",fraction limit), ("basis",rowsJSON basis), ("ticks_per_unit",N ticks)]
       empty s = O [("status",S s), ("trial_floor_ticks",Null), ("upper_ticks",Null)]
-      test m = case branch input basis b axes limit m of
+      -- Only feasible models contribute to the separation radius.
+      offsets = snd (inertia weights coords)
+      pointsFor m = case trials coords offsets basis m (digits input) of
         Left err | model == "unknown" && m == "binary32" && err == noPreimage -> Right Nothing
         other -> Just <$> other
-  if not full && not (transverseGap b (maximum (map (radius coords) selected)))
+  choices <- zip selected <$> traverse pointsFor selected
+  let feasible = [(m,ps) | (m,Just ps) <- choices]
+      rejected = [S m | (m,Nothing) <- choices]
+      worst = maximum [radius coords m | (m,_) <- feasible]
+  if not full && not (transverseGap b worst)
     then pure (O (base ++ [("reason",S "unproven_transverse_gap"), ("status",label Undetermined),
-                           ("branches",O []), ("axes",O [(n,empty "undetermined") | n <- names])]))
+                           ("branches",O []), ("axes",O [(n,empty "undetermined") | n <- names])]
+                       ++ [("infeasible",A rejected) | not (null rejected)]))
     else do
-      outcomes <- zip selected <$> traverse test selected
-      let branches = [(m,p) | (m,Just (p,_)) <- outcomes]
-          rejected = [S m | (m,Nothing) <- outcomes]
-          union = foldl1 (zipWith combine) [rs | (_,Just (_,rs)) <- outcomes]
+      outcomes <- traverse (uncurry (branch input basis b axes limit)) feasible
+      let branches = zip (map fst feasible) (map fst outcomes)
+          union = foldl1 (zipWith combine) (map snd outcomes)
           status = maximum [v | Interval _ _ v <- union]
           assessed = [("A",empty "not_applicable") | not full]
                   ++ zip (map (names !!) axes) (map (O . interval) union)

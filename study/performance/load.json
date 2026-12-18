@@ -1,0 +1,64 @@
+{
+  "started": "2026-12-17T21:16:58.404-05:00",
+  "benchmark_start": "2026-12-17T21:17:03.921-05:00",
+  "benchmark_stop": "2026-12-17T21:17:11.953-05:00",
+  "version": "0.1.0rc1",
+  "seed": 20261217,
+  "hardware": {
+    "cpu": "AMD Ryzen 7 9800X3D 8-Core Processor",
+    "logical_cpus": 16,
+    "physical_cores": 8,
+    "system": "Windows-11-10.0.26200-SP0",
+    "ghc": "The Glorious Glasgow Haskell Compilation System, version 9.6.7"
+  },
+  "monitor_psutil": "7.2.2",
+  "monitor_python": "3.12.10",
+  "baseline_mean_pct": 12.24,
+  "benchmark_mean_pct": 18.487866214001656,
+  "benchmark_peak_pct": 21.9,
+  "baseline": {
+    "start_count": 349,
+    "end_count": 349,
+    "changed": 0,
+    "interval_seconds": 5.25
+  },
+  "background": {
+    "start_count": 349,
+    "end_count": 349,
+    "changed": 2,
+    "interval_seconds": 8.296999999991385
+  },
+  "executable_sha256": "47d3bbe9e19479899a175debc64049ab2ac61451a6e9575ccbdac34e4e49233b",
+  "input_sha256": {
+    "performance/Measure.hs": "0482dcc7408f1b1fddd8d5e4c90ba940ffad5810d09fe4d2aaa25daf9f2ae92a",
+    "performance/observe.py": "b4939751a825ee182196a3ed469f98792588cbcf1cfa7a3ea5c21bfce0400a48",
+    "software/src/App.hs": "8b65ec4b19f8d927f6f72e639a64731e521d3b9d11bc9b026098baa1c63ba1c0",
+    "software/src/Bounds.hs": "8eb12e8ff113313e73e52013c39019a1bc99b7d0976c70c5f68b92a575165703",
+    "software/src/Formats.hs": "0629f96ff8386a2ea78640b64eba4ca3c67f78e2e10fdafc161bb27f2c42eb51",
+    "software/src/Proof.hs": "23c677f191b3b927e93001a076ffbd42ab8c516ceb4219f3fea4af9570063aab",
+    "software/src/Ratio.hs": "a7d05968c94ced6c4223f20545df0b9c2528f73623dada8366b4c862ac14fd58",
+    "software/src/SHA256.hs": "ae2237a85e81a90bff1f2d03d1acbc5a715113ff13d53af60f9bd59520cbfb10",
+    "software/src/Storage.hs": "2d2c9ecf42ea4d6804c60c5bc79beffd46063131d317c40ecb6d3109c9da7715",
+    "software/src/Wire.hs": "451d141f210424d3147cdd258c040ee0ed92c17f621c260db0073eac3d78db73",
+    "performance/inputs/10.xyz": "e5cc3a65ec1814e02c4f89879b3f50eae8bcc0e8d576ea69076af7319bfd182b",
+    "performance/inputs/100.xyz": "a22a873984f07425544cf5c152bbb8295634e6f96497b22aac6b3853a2838a66",
+    "performance/inputs/20.xyz": "318348b09f863f9b2d960117fc288e03e219da4b1df9bf937e74f9052bbc4a23",
+    "performance/inputs/200.xyz": "063f2c26b0995b2ac89cbba5944ba7f6ec6e956488b6aa31ce9e0d2e07652c39",
+    "performance/inputs/3.xyz": "44a4deaadba220cb182e98c14bf68a158a06416ed7e94ccd70d75d3f13a47537",
+    "performance/inputs/50.xyz": "6d1a9d25f65fbbe2f2f90aca458fae9dc7997f958a353539afafa69da38ba534",
+    "performance/inputs/6.xyz": "14847112e63a3018ac9cab615760534ec6bbb1af4bc3442821e66db59e2eec5e",
+    "performance/inputs/source.json": "48436b3df7db3fa034bf323d8bd5bc8f983dd6fb1e651ae12b73facf02f853b1"
+  },
+  "output_sha256": {
+    "cpu.csv": "a64cd14987da6d7bfc39c8ccb0dbd46e8b4126a59f41521f01b0ad687f6689d0",
+    "performance.csv": "d6cd6e0ac726e232879070bfe2ba66f54e4c477d9f00c7a7860f60df7e3268d0",
+    "benchmark.txt": "c1bd2e8991219196deff1390b7a4ee8e90d7f6ee5267987c9bf10a46134a4a09"
+  },
+  "archive_note": "Aggregate CPU measurements retained. Per-process names and the private path in inputs/source.json were removed. The historical input digests below refer to the original files.",
+  "benchmark_sources": {
+    "origin": "40a0be3e19d5e82c1ea714e025c53643881f740d",
+    "removed_documentation_lines": 37,
+    "sha256": "15344dcc4ea28d29eb9eb61086dc432f97297ed0754a5abc3d6cf3782493df2e"
+  },
+  "public_source_spec_sha256": "8c88f687146efe5e2bb77d3df3914015129ad5c28c57929009233833513fa3d8"
+}

@@ -70,7 +70,7 @@ For example, `[15.99491462, 2.014101778, 1.007825032]` assigns deuterium to atom
 | `unknown` | Take the union of these three processes. Other conversion sequences remain outside the model. |
 
 A nearest rounding step permits either choice at a tie.
-The explicit `binary32` model rejects a decimal field with no binary32 preimage.
+The explicit `binary32` model rejects a decimal field with no binary32 preimage before testing separation of the principal moments.
 The union omits infeasible branches and requires all remaining branches to pass.
 
 ## Verify a certificate
@@ -104,14 +104,20 @@ Put `ghc` on the search path. Run the following commands in the directory that c
 
 ```powershell
 New-Item -ItemType Directory -Force -Path bin,build,build-tests
-ghc -O2 -Wall -Werror -isrc -outputdir build -o bin/abcert.exe app/Main.hs
+ghc -O2 -Wall -Werror -isrc '-optl-Wl,--no-insert-timestamp' '-optl-Wl,--strip-all' -outputdir build -o bin/abcert.exe app/Main.hs
 ghc -O2 -Wall -Werror -isrc -outputdir build-tests -o build-tests/tests.exe tests/Main.hs
 .\build-tests\tests.exe
 ```
 
+The two Windows linker options omit the executable timestamp and debugging symbols. On Linux and macOS, omit both options and use the executable name appropriate to the platform.
+
 The executable and certificates use version `0.1.0rc1`. Cabal uses `0.1.0` for the build.
-Windows uses native exclusive file creation. The conditional Unix implementation requires `unix` 2.8 or later and has not been tested here.
-The packaged test suite runs nine groups. It skips three additional checks that require local QM9 records outside the packages.
+Windows uses native exclusive file creation. The Unix implementation requires `unix` 2.8 or later. [GitHub Actions run 50235699527](https://github.com/yichuanlin07/ABCert/actions/runs/50235699527) tested commit `40a0be3` on Ubuntu 24.04 and macOS 15 with GHC 9.6.7 and `unix` 2.8.6.0. That run predates the binary32 feasibility fix.
+The default test run executes nine groups. To run three additional QM9 checks, copy the three files from [study/validation/inputs](https://github.com/yichuanlin07/ABCert/tree/main/study/validation/inputs) into a new `local-inputs` directory beside `abcert.cabal` and run the tests again. These inputs are in the repository and are omitted from the standalone downloads.
+
+## Reproduce the study
+
+The repository includes [study/README.md](https://github.com/yichuanlin07/ABCert/blob/main/study/README.md), the Python reference verifier, analysis scripts, derived tables and checksums. Use a separate working copy for reproduction. The Windows package runs without Python.
 
 ## Provenance and license
 

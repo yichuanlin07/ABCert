@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=70", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "reference-verifier"
+version = "0.1.0rc1"
+description = "Bounds on rounding errors in ordered rigid-rotor rotational constants"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = []
+
+[project.optional-dependencies]
+generate = ["numpy>=1.26"]
+logs = ["cclib>=1.8.1,<2"]
+cif = ["gemmi>=0.7,<0.8"]
+test = ["pytest>=8", "numpy>=1.26", "cclib>=1.8.1,<2", "gemmi>=0.7,<0.8"]
+
+[project.scripts]
+reference-verifier = "reference_verifier.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+reference_verifier = ["masses.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-ra"

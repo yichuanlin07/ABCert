@@ -1,0 +1,76 @@
+{
+  "started": "2026-12-17T19:43:33.596996-05:00",
+  "finished": "2026-12-17T19:43:36.262646-05:00",
+  "version": "0.1.0rc1",
+  "seed": null,
+  "verified_100ppm": 389,
+  "changed_100ppm": 0,
+  "checks": [
+    {
+      "ppm": 100,
+      "records": 133880,
+      "pairs": 8961860260,
+      "candidates": 389,
+      "xyz": 201,
+      "sdf": 203,
+      "gained": 8,
+      "lost": 6,
+      "retained": 195,
+      "certified_match": 0,
+      "certified_nonmatch": 8961859965,
+      "unresolved": 295,
+      "stored_open": 203,
+      "extra_open": 92,
+      "flips": 14,
+      "open_flips": 14
+    },
+    {
+      "ppm": 1000,
+      "records": 133880,
+      "pairs": 8961860260,
+      "candidates": 2259,
+      "xyz": 1000,
+      "sdf": 1002,
+      "gained": 11,
+      "lost": 9,
+      "retained": 991,
+      "certified_match": 541,
+      "certified_nonmatch": 8961858627,
+      "unresolved": 1092,
+      "stored_open": 461,
+      "extra_open": 631,
+      "flips": 20,
+      "open_flips": 20
+    },
+    {
+      "ppm": 10000,
+      "records": 133880,
+      "pairs": 8961860260,
+      "candidates": 409285,
+      "xyz": 362171,
+      "sdf": 362213,
+      "gained": 660,
+      "lost": 618,
+      "retained": 361553,
+      "certified_match": 335928,
+      "certified_nonmatch": 8961470502,
+      "unresolved": 53830,
+      "stored_open": 26285,
+      "extra_open": 27545,
+      "flips": 1278,
+      "open_flips": 1278
+    }
+  ],
+  "inputs_sha256": {
+    "candidates.json": "de32ae7329213ef83389a6e9241befaf25c5ee0ccb84d511b2de7fae375a0219",
+    "bounds.json": "153a8cbf0e608af0bd9fe8acb361644ffcfa63b13d39596db22c804994b315ed",
+    "bounds.jsonl.gz": "559649448d75b1b601c29ce9957dbe880a13c6e242271925c56360d02362448f",
+    "classify.py": "616ecc04e12d6adcbe2e2166622e37d5c2de39f58dfc3bbd25d288bd789beac0"
+  },
+  "outputs_sha256": {
+    "counts.csv": "eb5d94f96f4e60f6492a6b481ed543ac712b46efb71e1d22cb8324cb3ee99999",
+    "pairs-100.csv.gz": "34d476116c1df82e5902223022f9c2d1ef72a849f73ae6c91c38736082697dcf",
+    "pairs-1000.csv.gz": "7e4a2599735134215a37b90567df5220e03f31f425bb1fed78a6eef8ea85bd49",
+    "pairs-10000.csv.gz": "9e39c9f25efbf3073b92d34e66f24aac37b4a315ea7c12b990e0005a929989a9"
+  }
+}

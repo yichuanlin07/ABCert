@@ -1,0 +1,90 @@
+{
+  "raw_log_files": 7443,
+  "selected": 82,
+  "failures": [
+    [
+      "calcs/1/fudging/calc.log",
+      "substring not found"
+    ],
+    [
+      "calcs/4/fudging/calc.log",
+      "substring not found"
+    ],
+    [
+      "calcs/9/fudging/calc.log",
+      "optimization"
+    ],
+    [
+      "calcs/11/fudging/calc.log",
+      "substring not found"
+    ],
+    [
+      "calcs/21/fudging/calc.log",
+      "substring not found"
+    ],
+    [
+      "calcs/26/fudging/calc.log",
+      "termination"
+    ],
+    [
+      "calcs/31/fudging/calc.log",
+      "substring not found"
+    ],
+    [
+      "calcs/32/fudging/calc.log",
+      "substring not found"
+    ],
+    [
+      "calcs/34/fudging/calc.log",
+      "termination"
+    ],
+    [
+      "calcs/46/fudging/calc.log",
+      "termination"
+    ],
+    [
+      "calcs/50/fudging/calc.log",
+      "substring not found"
+    ],
+    [
+      "calcs/57/fudging/calc.log",
+      "termination"
+    ],
+    [
+      "calcs/77/fudging/calc.log",
+      "termination"
+    ]
+  ],
+  "duplicates": [
+    [
+      "52",
+      "16"
+    ]
+  ],
+  "paired": 68,
+  "groups": 67,
+  "methods": {
+    "RM06/CC-pVQZ": 36,
+    "RMP2-FC/CC-pVQZ": 1,
+    "RM06/3-21G": 1,
+    "RM052X/CC-pVQZ": 1,
+    "RM052X/CC-pVTZ": 1,
+    "RM052X/3-21G": 2,
+    "RM06/6-31G": 1,
+    "RM05/6-31G": 2,
+    "RO3LYP/CC-pVQZ": 10,
+    "RBLYP/3-21G": 2,
+    "RM062X/CC-pVQZ": 1,
+    "RwB97XD/CC-pVTZ": 2,
+    "RPBEPBE/3-21G": 1,
+    "RwB97XD/6-31G": 2,
+    "RM05/CC-pVTZ": 1,
+    "RB97D3/CC-pVQZ": 1,
+    "RM062X/3-21G": 1,
+    "RPBEPBE/6-31G": 1,
+    "RB97D3/3-21G": 1
+  },
+  "versions": {
+    "ES64L-G16RevA.03": 68
+  }
+}

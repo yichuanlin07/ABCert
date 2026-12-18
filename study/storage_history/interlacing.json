@@ -1,0 +1,19 @@
+{
+  "version": "0.1.0rc1",
+  "executed": "2026-12-17T19:17:42.936992-05:00",
+  "seed": null,
+  "input_sha256": {
+    "nci.json": "9b27331edbb1e194f1f90b7902a8568b18d556a8c91b8835dbdc81d44c20f6c8",
+    "raw_outputs.tar.xz": "46793b22a0914b11affbb48540d9f9163f1d9b663ee3620727df73c575673eba",
+    "gdb9.tar.gz": "45255048ac6d83ea4b923ecdf7d6fb6dc62bfec5e80fbc5bcfd93a62157a31db",
+    "dsgdb9nsd.xyz.tar.bz2": "3a63848ac80691bdb8d41834b575afad345b9300d7a2db0c38adb7f6eaa8360c",
+    "archive_ids.json": "dfe69b7e0b90f8e3cb569e7ec998f0903e079a348dbe247029a8e91560548466",
+    "sample.json": "e8a09e85cfac521ab84a854e20f6c03ba3b4ddf055dbaded7a03cdd03792f1d1",
+    "interlacing.py": "b8c4884be60d2ca6e7d6255d9c61ca08d3fb5c621d9b164989c0eed50026a979",
+    "rebuild.py": "03cbc4a623a57671443509677c513acec9ee7edfa287a1e0db114f3a33585e9e",
+    "direct.csv": "ecfaa40a06de49c5892f8c5781794e986a37b2ea83ea333710f165a0c939c95c",
+    "masses.json": "1611643588ca260ae9a0158387e6fc82f0dfd89fa17e3c89f033ea9b522e0bc8"
+  },
+  "observations": 2645,
+  "max_gap": 0.0
+}

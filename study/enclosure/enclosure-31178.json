@@ -1,0 +1,97 @@
+{
+  "start": "2026-12-18T12:53:21-05:00",
+  "finish": "2026-12-18T12:53:22-05:00",
+  "id": 31178,
+  "version": "0.1.0rc1",
+  "model": "truncate",
+  "seed": null,
+  "inputs_sha256": {
+    "31178-truncate.json": "d6ddc1ec17f064890aa2b4ee6c14ab27422419689d09c96044419faa32fd8d14",
+    "archive_pairs.json": "0e9c243bcf660aef08ecb671601309f450930a625fb11a32e16e27fe1fcc5362",
+    "masses.json": "1611643588ca260ae9a0158387e6fc82f0dfd89fa17e3c89f033ea9b522e0bc8",
+    "sample-31178.json": "2a36bff3797df78cf7623ea067fb2e9429aeaf365f113e211fc5f0caa46ce6c6",
+    "sample.py": "94f3f7ab04caa5c661a66fd27553ecf9133e8bf7956fec9a0ae0bec590d182e6"
+  },
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "mpmath": "1.3.0",
+  "mp_dps": 110,
+  "script_sha256": "9315f5f570790f84cae39ece134296d6a3b008d3dbbdf37e04fd76ce16c73b8d",
+  "covered_closed_cell_vertices": 281474976710656,
+  "enumerated_feasible_vertices": 1,
+  "directions": "independent_file_eigenvectors_10^34",
+  "root_scaling": "100000000000000000000000000000000000000000000000000000000000000000",
+  "strict_comparisons": [
+    {
+      "axis": "A",
+      "side": "lower",
+      "positive_pivots": 3,
+      "scaled_pivot_floor_10_to_36": [
+        19980098344453843396817423607600,
+        532012145395497187510669530004387031,
+        678627890196763121095255580383988550
+      ]
+    },
+    {
+      "axis": "A",
+      "side": "upper",
+      "positive_pivots": 1,
+      "scaled_pivot_floor_10_to_36": [
+        299041817256195965959827
+      ]
+    },
+    {
+      "axis": "B",
+      "side": "lower",
+      "positive_pivots": 2,
+      "scaled_pivot_floor_10_to_36": [
+        70556790503536755840519935054359,
+        313218689704512628816382463758641797
+      ]
+    },
+    {
+      "axis": "B",
+      "side": "upper",
+      "positive_pivots": 2,
+      "scaled_pivot_floor_10_to_36": [
+        1138037730494781578293020402555870525,
+        989339568849158601435405
+      ]
+    },
+    {
+      "axis": "C",
+      "side": "lower",
+      "positive_pivots": 1,
+      "scaled_pivot_floor_10_to_36": [
+        49659817055218067582733905439437
+      ]
+    },
+    {
+      "axis": "C",
+      "side": "upper",
+      "positive_pivots": 3,
+      "scaled_pivot_floor_10_to_36": [
+        2113077629058033406793906069747728707,
+        456051396683253278012312597269387829,
+        775107691744156479450856
+      ]
+    }
+  ],
+  "strict_all_axis_enclosure": true,
+  "feasible_lower_checks": {
+    "A": {
+      "T_floor_times_10_to_48": 87722599154106923780865027286531273095102862,
+      "T_ceiling_times_10_to_48": 87722599154106923780865027286531273095102863,
+      "relative_gap_ceiling_times_10_to_42": 37457233652001123262680849121029849362
+    },
+    "B": {
+      "T_floor_times_10_to_48": 87213010065311195475224468258568869323699498,
+      "T_ceiling_times_10_to_48": 87213010065311195475224468258568869323699499,
+      "relative_gap_ceiling_times_10_to_42": 44499492517208266532620119529646861623
+    },
+    "C": {
+      "T_floor_times_10_to_48": 81191998156498024613768360525644009518442244,
+      "T_ceiling_times_10_to_48": 81191998156498024613768360525644009518442245,
+      "relative_gap_ceiling_times_10_to_42": 17536746653665549925113349141414355269
+    }
+  }
+}

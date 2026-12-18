@@ -1,0 +1,6 @@
+# Full Python dependencies for regenerating all raw-archive analyses and benchmarks (Python 3.12.10)
+-r requirements.txt
+scipy==1.18.1
+mpmath==1.3.0
+rdkit==2026.09.3
+psutil==7.2.2

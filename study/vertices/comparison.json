@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-17T19:16:25-05:00",
+  "seed": null,
+  "sha256": {
+    "vertices.csv": "a58bec1550d3c04ad9e5638b9c40a48ac1e15d37ec375f5859bb6ae0d905b5ee",
+    "summary.json": "ea7ef8c41dc54328f169bbfcc08b520ceed49e637f03536c645233cf008d2e4f",
+    "compare.py": "5bc9aacb344796abdcba85495df5290b591f28465813f1d15f790679d7b21e35"
+  },
+  "strata": [
+    {
+      "n": 3,
+      "files": 8,
+      "vertices_per_file": 512,
+      "vertices": 4096
+    },
+    {
+      "n": 4,
+      "files": 8,
+      "vertices_per_file": 4096,
+      "vertices": 32768
+    },
+    {
+      "n": 5,
+      "files": 8,
+      "vertices_per_file": 32768,
+      "vertices": 262144
+    },
+    {
+      "n": 6,
+      "files": 6,
+      "vertices_per_file": 262144,
+      "vertices": 1572864
+    }
+  ],
+  "total": 1871872,
+  "margins": {
+    "file": {
+      "vertex_minus_lower": {
+        "minimum": "1.655756324120532748725512851291341667715966403956E-11",
+        "key": [
+          "G16",
+          "15"
+        ],
+        "count": 30
+      },
+      "upper_minus_vertex": {
+        "minimum": "1.44243675879467251274487148708658332284033596044E-12",
+        "key": [
+          "G16",
+          "15"
+        ],
+        "count": 30
+      }
+    },
+    "constant": {
+      "vertex_minus_lower": {
+        "minimum": "8.350920462518060801318918979276463315967696218675E-12",
+        "key": [
+          "G16",
+          "61",
+          "B"
+        ],
+        "count": 90
+      },
+      "upper_minus_vertex": {
+        "minimum": "2.4941980495126578070611792687004866187132737834E-13",
+        "key": [
+          "G16",
+          "28",
+          "B"
+        ],
+        "count": 90
+      }
+    }
+  },
+  "max_abs_vertex_delta": "4.4E-56",
+  "lower_delta_over_one_tick": [
+    {
+      "source": "G4",
+      "id": "10",
+      "delta": "2.05074785235E-9"
+    },
+    {
+      "source": "G4",
+      "id": "42",
+      "delta": "3.83274598228E-9"
+    },
+    {
+      "source": "G4",
+      "id": "61",
+      "delta": "-3.144443169553E-8"
+    }
+  ]
+}

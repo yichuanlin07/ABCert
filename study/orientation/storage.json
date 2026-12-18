@@ -1,0 +1,54 @@
+{
+  "executed": "2026-12-17T19:10:06.927070-05:00",
+  "version": "0.1.0rc1",
+  "python": "3.12.10",
+  "numpy": "2.5.5",
+  "seed": null,
+  "input_sha256": {
+    "historical/source/input/data/gdb9.tar.gz": "45255048ac6d83ea4b923ecdf7d6fb6dc62bfec5e80fbc5bcfd93a62157a31db",
+    "historical/source/input/data/dsgdb9nsd.xyz.tar.bz2": "3a63848ac80691bdb8d41834b575afad345b9300d7a2db0c38adb7f6eaa8360c",
+    "historical/source/input/protocol/archive_ids.json": "dfe69b7e0b90f8e3cb569e7ec998f0903e079a348dbe247029a8e91560548466",
+    "historical/source/input/protocol/second_ids.json": "3d8e2c1c8e51fcc0ac619bda422d733b9ee976837d4366da8e7b3d0d44fead8c",
+    "historical/source/input/results/archive_flow.csv": "714798625fd5eddd912404f527d7ad9e50e524a7601cbc1c6e7252437a56bf36",
+    "historical/source/input/results/second_flow.csv": "15a05a0535b8c28e3df8f6cebf96c905e99aa605c63986ccc10575f7945ad013",
+    "historical/baseline/reference_verifier/src/reference_verifier/__init__.py": "96a39e263708f9127088816a6d4a314ae8eb345ef164a5b32619793d647a9898",
+    "historical/baseline/reference_verifier/src/reference_verifier/formats.py": "35fc109a1ca4827b823fa33c673b1f99a7f0762be629fa93996c5c4810febaf2",
+    "historical/baseline/reference_verifier/src/reference_verifier/proof.py": "d9e30d30b93b037d2592bbecd8146dcd1eb6a0cb525ee00491dd600515f6db90",
+    "historical/baseline/reference_verifier/src/reference_verifier/storage.py": "7fafec496ad67b4a081745f2823027cd702725a7e434f0098b094e075ff71241",
+    "historical/baseline/reference_verifier/src/reference_verifier/integer.py": "fdbfd62bea718a5808014f5db1627b6239e7218871839db6b9b154c6f8cb1deb",
+    "historical/baseline/reference_verifier/src/reference_verifier/masses.json": "1611643588ca260ae9a0158387e6fc82f0dfd89fa17e3c89f033ea9b522e0bc8",
+    "historical/baseline/orientation/common.py": "eb567b7893777e70c0030b044ca9879a92374001fc2ca56472b779646b2f6720",
+    "historical/baseline/orientation/qm9.py": "2df1280e4b392727943aeecbc9963f879913b0a597c1c6c44c1b357c06668d3d"
+  },
+  "original_sample_seeds": [
+    20261217,
+    20261218
+  ],
+  "batches": [
+    {
+      "components": 110967,
+      "direct_tie_even_mismatches": 31,
+      "excess": 31,
+      "ties": 0,
+      "binary_mismatches": 0,
+      "files": 2048,
+      "exception_files": 31,
+      "max_gap": "0.000050172"
+    },
+    {
+      "components": 222366,
+      "direct_tie_even_mismatches": 62,
+      "excess": 61,
+      "ties": 1,
+      "binary_mismatches": 0,
+      "files": 4096,
+      "exception_files": 61,
+      "max_gap": "0.0000501763"
+    }
+  ],
+  "output_sha256": {
+    "storage.csv": "7f4b465836e3022e0a158269ebf680849e467b6979b9ad284711a0110ace5bb3",
+    "exceptions.csv": "89e9b4e8c932ce2a29b7918c15984216317c53d0d9a8acab96d66241ae1550ee"
+  },
+  "finished": "2026-12-17T19:10:32.772850-05:00"
+}

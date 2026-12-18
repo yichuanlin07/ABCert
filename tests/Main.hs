@@ -158,6 +158,17 @@ limits = temporary "xyz" $ \path -> do
   reject (args "10" "binary32")
   union <- run (args "10" "unknown")
   check "Empty binary32 preimage" (at union "infeasible" == A [S "binary32"] && at union "status" == S "certain")
+  -- A large shift makes the binary32 radius too wide, but neither coordinate has a preimage.
+  forM_ [("20000000.75","counterexample"),("20000000.02","undetermined")] $ \(x,expected) -> do
+    writeFile path ("2\nSynthetic\nH 20000000.01 0 0\nH " ++ x ++ " 0 0\n")
+    refused <- tryIOError (run (args "2" "binary32"))
+    check "Preimage before gap" (either (isInfixOf "no binary32 preimage" . show) (const False) refused)
+    result <- run (args "2" "unknown")
+    check "Feasible models only" (at result "infeasible" == A [S "binary32"] && at result "status" == S expected)
+    if expected == "undetermined"
+      then check "Unresolved feasible gap" (at result "reason" == S "unproven_transverse_gap")
+      else check "Transverse union" (at result "assessed_constants" == S "BC"
+                                    && all (\m -> at (at result "branches") m == S expected) ["direct","truncate"])
 
 isotope :: IO ()
 isotope = temporary "json" $ \path -> do

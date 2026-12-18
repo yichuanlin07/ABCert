@@ -1,0 +1,20 @@
+{
+  "ended": "2026-12-17T19:14:42.208713-05:00",
+  "workers": 7,
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "numpy": "2.5.5",
+  "n": 133885,
+  "sums": {
+    "xyz_eligible": 133880,
+    "sdf_eligible": 133880,
+    "direct": 131794,
+    "binary32": 133885,
+    "truncate": 1,
+    "union": 133885,
+    "flagged": 3054,
+    "subset": 2048
+  },
+  "factor_MHz_u_A2": 505379.00843535265,
+  "moment_units_per_u_A2": 100000000000,
+  "seconds": 7.199
+}
