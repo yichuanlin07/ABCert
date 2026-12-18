@@ -1,0 +1,22 @@
+{
+  ".gitattributes": "ed52ccb3541226d583cf18fa3a3c271a8fbf1c66fbc6d0ddc761f8034f25fff9",
+  "CHANGELOG.md": "296f5f05ec16a21a39a0316458e5487a49a390826d3da9ee174ed1146ce95ec8",
+  "CITATION.cff": "bd6c58448525102e904296483481013a2048f9a3050d7b298c55bf35b54b2b00",
+  "LICENSE": "3725ee444c80d49a32c8c1b067e442fec71ddf6a2431967ceae692989ec24fed",
+  "README.md": "356e73f8aa0ace436c02cde7e8dc198a04adb768eda986a029252e147f887eb7",
+  "Setup.hs": "5c0d28640ac60b91defc9095525f84b31e9c7f81dcdb4ed9c325f6390a7ae0a6",
+  "abcert.cabal": "4cba8d05d0992bd0e039aa2560915646e4cbffb6a8e6919c4e0381e951e81113",
+  "app/Main.hs": "a75efbb59930418b356e6641c65b2afe8dfcc00c79156521b34acac1a9ccfd5a",
+  "downloads/ABCert-0.1.0rc1-windows-x64.zip": "9b2357ef538b6db6535313bef014553dec2872cd2778ca4d04563b623c291d28",
+  "examples/water.xyz": "d52730edbd4c08a9d1389e1138e0a0dd966e3db82f3222d5328ee686f68d845e",
+  "examples/water_6.xyz": "3fef5c66a9a66940458934350ca064eab99866f44e7a97f72ccd93887b53efaf",
+  "src/App.hs": "48b17e833ff022c39abbcc623612bdefede6e97b8d38a58a483cea0da62ae233",
+  "src/Bounds.hs": "af3d9f10aa0493021fe43294027fe0ad2351c8b3f7494e51f8eb0d1d21f0ef45",
+  "src/Formats.hs": "4f36fa5cd25ae851bbd0ae9a1ac73bcbe10ece4f7ced54e6627d13fedcf7513d",
+  "src/Proof.hs": "2b89f1030937fc1cb64b27408ee9fd9f2c11fd0dd29c80814569659828966dc3",
+  "src/Ratio.hs": "37b322493e0e56bb48641845c883eb04f39c80bfc8e2286b0f82174ad67918c5",
+  "src/SHA256.hs": "cc5d1e56d3832d791b2b952af48ccb1d74cddc0cd43366b66ee3aa849f1f1b68",
+  "src/Storage.hs": "c07a3bef49e28995a2766f94ad891b865f80262c1288c98cfa7cf534a127e71e",
+  "src/Wire.hs": "9cb12c3e328dad16972fe19fbf743ab05561b546794b05dfc93d6dc64eab5628",
+  "tests/Main.hs": "2bf3dc4152215dafb74ce7e261a027af14382cdfdfa27f7f7d210f00fdda3c8e"
+}
